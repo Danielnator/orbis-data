@@ -418,7 +418,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026 text)",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/sudan/",
+   "source_url": "https://web.archive.org/web/20260118140935/https://www.cia.gov/the-world-factbook/countries/sudan/",
    "quote": "prior to the outbreak of fighting between the SAF and the RSF in 2023, size estimates for Sudan's armed forces varied widely: up to 200,000 SAF; up to 100,000 RSF; up to 80,000 Central Reserve Police (2023)",
    "method": "Pre-war SAF upper estimate kept as best figure; RSF (now the enemy) and Central Reserve Police excluded; allied militias and mobilized volunteers (e.g. a ~20,000-strong allied brigade per USCIRF) could push the effective total above the pre-war figure, hence the high bound."
   },
@@ -509,7 +509,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026 text)",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/south-sudan/",
+   "source_url": "https://web.archive.org/web/20260118125100/https://www.cia.gov/the-world-factbook/countries/south-sudan/",
    "quote": "information varies; estimated 150-200,000 active Defense Forces (2025)",
    "method": "Midpoint of the Factbook range."
   },
@@ -743,7 +743,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026), public domain",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/argentina/",
+   "source_url": "https://web.archive.org/web/20260115161514/https://www.cia.gov/the-world-factbook/countries/argentina/",
    "quote": "approximately 75,000 active-duty Armed Forces (45,000 Army; 15,000 Navy, including about 3,500 marines; 15,000 Air Force) (2025)",
    "method": "Baseline figure supplied in the group brief (US government source)."
   },
@@ -756,7 +756,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen edition, January 2026; public domain), as supplied in the group brief",
-   "source_url": "https://www.cia.gov/the-world-factbook/",
+   "source_url": "https://github.com/factbook/factbook.json",
    "quote": "approximately 75,000 active-duty military personnel (2025)",
    "method": "Factbook figure; Regular Force only."
   },
@@ -769,7 +769,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026), public domain",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/chile/",
+   "source_url": "https://web.archive.org/web/20260118183311/https://www.cia.gov/the-world-factbook/countries/chile/",
    "quote": "approximately 70,000 active Armed Forces (40,000 Army; 20,000 Navy; 10,000 Air Force); approximately 50,000 Carabineros (2025)",
    "method": "Baseline figure supplied in the group brief (US government source); Carabineros excluded."
   },
@@ -782,7 +782,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026 text, public domain)",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/lebanon/",
+   "source_url": "https://web.archive.org/web/20260118234636/https://www.cia.gov/the-world-factbook/countries/lebanon/",
    "quote": "approximately 70,000 active Lebanese Armed Forces (2025)",
    "method": "Factbook figure; range reflects LAF's announced recruitment for southern deployment in 2025 (not quantified in an allowed source)."
   },
@@ -873,7 +873,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026), public domain",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/singapore/",
+   "source_url": "https://web.archive.org/web/20260115183720/https://www.cia.gov/the-world-factbook/countries/singapore/",
    "quote": "information varies; approximately 55,000 active-duty Armed Forces (40,000 Army; 7,000 Navy; 8,000 Air Force) (2025)",
    "method": "Factbook figure, allowed input per group brief. Includes full-time national servicemen; Singapore does not publish SAF strength."
   },
@@ -886,7 +886,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026 text)",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/cuba/",
+   "source_url": "https://web.archive.org/web/20260118170254/https://www.cia.gov/the-world-factbook/countries/cuba/",
    "quote": "limited available information; estimated 50,000 active Armed Forces (2025)",
    "method": "Factbook figure; +/-20% given limited information."
   },
@@ -899,7 +899,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen edition, January 2026; public domain), as supplied in the group brief",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/kazakhstan/",
+   "source_url": "https://github.com/factbook/factbook.json",
    "quote": "available information varies widely; estimated 50,000 active Armed Forces; estimated 30,000 National Guard (2025)",
    "method": "Factbook estimate supplied in the brief, not independently confirmed; the National Guard is excluded."
   },
@@ -938,7 +938,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen edition, January 2026; public domain), as supplied in the group brief",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/uzbekistan/",
+   "source_url": "https://web.archive.org/web/20260118162657/https://www.cia.gov/the-world-factbook/countries/uzbekistan/",
    "quote": "limited available information; estimated 50,000 active Armed Forces (2025)",
    "method": "Factbook estimate supplied in the brief, not independently confirmed; the range is carried over from the earlier round and is judgement."
   },
@@ -990,7 +990,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026 edition, public domain), as supplied in the Orbis group brief",
-   "source_url": "https://www.cia.gov/the-world-factbook/",
+   "source_url": "https://github.com/factbook/factbook.json",
    "quote": "Netherlands: approximately 43,000 active-duty professional military personnel (2025)",
    "method": "Taken as given from the frozen Factbook baseline (allowed input per brief); not independently verified against national sources. May include Marechaussee personnel; check."
   },
@@ -1016,7 +1016,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026), Military and Security Forces, Oman",
-   "source_url": "https://www.cia.gov/the-world-factbook/",
+   "source_url": "https://github.com/factbook/factbook.json",
    "quote": "approximately 40,000 active Sultan's Armed Forces (2025)",
    "method": "Factbook's approximate active-force figure (allowed input for troops per group brief)"
   },
@@ -1081,7 +1081,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/turkmenistan/",
+   "source_url": "https://web.archive.org/web/20260118054222/https://www.cia.gov/the-world-factbook/countries/turkmenistan/",
    "quote": "estimated 35,000 active Armed Forces (2025)",
    "method": "CIA estimate of active armed forces."
   },
@@ -1133,7 +1133,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/laos/",
+   "source_url": "https://web.archive.org/web/20260119001922/https://www.cia.gov/the-world-factbook/countries/laos/",
    "quote": "estimated 30,000 active Armed Forces; estimated 100,000 Self-Defense Militia Forces (2025)",
    "method": "CIA estimate of active armed forces; militia excluded."
   },
@@ -1328,7 +1328,7 @@
    "basis": "orbis_estimate",
    "as_of": "2025",
    "source": "Puolustusvoimat annual report and accounts 2025; State budget proposal 2026, chapter 27.10",
-   "source_url": "https://puolustusvoimat.fi/documents/1948673/0/PUOLUSTUSVOIMAT%20-%20KIRJANPITOYKSIK%C3%96N%20TOIMINTAKERTOMUS%20JA%20TILINP%C3%84%C3%84T%C3%96S%20VUODELTA%202025.pdf/8fa7ff92-c3bd-5fa1-1144-fa41bd7c60ea ; https://budjetti.vm.fi/indox/sisalto.jsp?year=2026&lang=fi&maindoc=/2026/tae/hallituksenEsitys/hallituksenEsitys.xml&id=/2026/tae/hallituksenEsitys/YksityiskohtaisetPerustelut/27/10/10.html",
+   "source_url": "https://puolustusvoimat.fi/documents/1948673/0/PUOLUSTUSVOIMAT%20-%20KIRJANPITOYKSIK%C3%96N%20TOIMINTAKERTOMUS%20JA%20TILINP%C3%84%C3%84T%C3%96S%20VUODELTA%202025.pdf/8fa7ff92-c3bd-5fa1-1144-fa41bd7c60ea",
    "quote": "\"Puolustusvoimien henkilöstömäärä oli vuoden 2025 lopussa 13 709.\" / \"sotilashenkilöstöä 65 %\" / \"Koulutetut varusmiehet (lkm)\" 2025: 20 700",
    "method": "Factbook 31,000 is too high. Military staff = 13,709 x 65% = ~8,900, plus conscripts in service on average = ~14,200 (20,700 trained a year at an assumed average service of ~246 days across the 165/255/347-day mix, plus dropouts). The two annual-report quotes were read from search-index excerpts because the Defence Forces site blocks fetches; the budget figure was read directly."
   },
@@ -1341,7 +1341,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026 edition, public domain), as supplied in the Orbis group brief",
-   "source_url": "https://www.cia.gov/the-world-factbook/",
+   "source_url": "https://github.com/factbook/factbook.json",
    "quote": "Belgium: approximately 23,000 active-duty military personnel (2025)",
    "method": "Taken as given from the frozen Factbook baseline (allowed input per brief); not independently verified against national sources. "
   },
@@ -1354,7 +1354,7 @@
    "basis": "orbis_estimate",
    "as_of": "2026",
    "source": "Parliamentary answer 3597/AB (Defence Minister Tanner, 3 Feb 2026); ORF 3 Feb 2026 citing the Defence Ministry",
-   "source_url": "https://www.parlament.gv.at/dokument/XXVIII/AB/3597/imfname_1737528.pdf ; https://orf.at/stories/3419022/",
+   "source_url": "https://www.parlament.gv.at/dokument/XXVIII/AB/3597/imfname_1737528.pdf",
    "quote": "\"tatsächlichen Dienstantritte zum Präsenzdienst (Grundwehrdienst)\" ... \"2024 14.661\" / \"Nach Angaben des Verteidigungsministeriums gehören dem Bundesheer derzeit rund 14.200 Berufssoldatinnen und -soldaten, 33.000 Milizsoldatinnen und -soldaten und 15.000 Grundwehrdiener an.\"",
    "method": "Drop the ~8,000 militia in refresher training. Regular = ~14,200 career soldiers + conscripts in service at a time (14,661 entered basic service in 2024 x 6 months / 12 = ~7,300). The 14,200 is the ministry figure as reported by ORF; unclear whether it includes Zeitsoldaten."
   },
@@ -1419,7 +1419,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook, Military and Security (Jan 2026)",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/somalia/",
+   "source_url": "https://web.archive.org/web/20260118023838/https://www.cia.gov/the-world-factbook/countries/somalia/",
    "quote": "estimated 20,000 active Somali Armed Forces (2025)",
    "method": "CIA Factbook estimate; excludes police, NISA, AUSSOM and regional/clan forces."
   },
@@ -1445,7 +1445,7 @@
    "basis": "orbis_estimate",
    "as_of": "2025",
    "source": "Swiss Federal Council press release, 3 Mar 2026; Swiss Army Training Command interim report, 21 Aug 2026",
-   "source_url": "https://www.admin.ch/de/newnsb/zzJujbncJVvww3zq_Mu6U ; https://www.vtg.admin.ch/dam/de/sd-web/nQNi7ly8GMU-/Zwischenbericht_Massnahmen_DsG_de.pdf",
+   "source_url": "https://www.admin.ch/de/newnsb/zzJujbncJVvww3zq_Mu6U",
    "quote": "\"2025 wurden in der Schweizer Armee insgesamt 5'741'469 Diensttage geleistet.\" / \"Die Schweizer Armee mit ihren 147'000 Milizangehörigen, 3'000 Berufsmilitärs, ungefähr 6'000 Zivilangestellten...\"",
    "method": "Factbook 145,000 is the whole militia headcount. On-duty average = 2025 service days 5,741,469 / 365 = 15,730 militia (recruits, single-stretch servers, refresher courses) + ~3,000 career military = ~18,700. Range covers seasonal peaks and whether contract (Zeit-) military are in the 3,000."
   },
@@ -1471,7 +1471,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026), Military and Security Forces, Kuwait",
-   "source_url": "https://www.cia.gov/the-world-factbook/",
+   "source_url": "https://github.com/factbook/factbook.json",
    "quote": "approximately 17,000 active Kuwait Armed Forces; approximately 7,000 National Guard (2025)",
    "method": "Factbook's approximate active-force figure (allowed input for troops per group brief)"
   },
@@ -1575,7 +1575,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026), Military and Security Forces, Qatar",
-   "source_url": "https://www.cia.gov/the-world-factbook/",
+   "source_url": "https://github.com/factbook/factbook.json",
    "quote": "approximately 15,000 active-duty Qatar Armed Forces (2025)",
    "method": "Factbook's approximate active-force figure (allowed input for troops per group brief)"
   },
@@ -1822,7 +1822,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/djibouti/",
+   "source_url": "https://web.archive.org/web/20260118090337/https://www.cia.gov/the-world-factbook/countries/djibouti/",
    "quote": "estimated 10-12,000 active Armed Forces, including Gendarmerie (2025)",
    "method": "CIA figure includes the Gendarmerie; Orbis subtracts an assumed 2,000-3,000 gendarmes (judgement) to get regular armed forces only."
   },
@@ -1848,7 +1848,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026 edition)",
-   "source_url": "https://www.cia.gov/the-world-factbook/",
+   "source_url": "https://github.com/factbook/factbook.json",
    "quote": "approximately 7,500 active troops (2025)",
    "method": "Factbook baseline as given in the g10 brief. Official cross-check: Ligji nr. 115/2024 Tab. 2 sets the Ministry of Defence headcount at 8,854 'punonjës' for 2025 (8,863 in 2024; 9,299 in 2026), but that is all MoD staff incl. civilians, so not used as active troops."
   },
@@ -1861,7 +1861,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook, Military and Security (Jan 2026)",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/bhutan/",
+   "source_url": "https://web.archive.org/web/20260116192720/https://www.cia.gov/the-world-factbook/countries/bhutan/",
    "quote": "estimated 7-8,000 active Royal Bhutan Army (2025)",
    "method": "Midpoint of Factbook range."
   },
@@ -1926,7 +1926,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026), public domain",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/north-macedonia/",
+   "source_url": "https://web.archive.org/web/20260115042139/https://www.cia.gov/the-world-factbook/countries/north-macedonia/",
    "quote": "approximately 6,000 active military personnel (2025)",
    "method": "Baseline figure supplied in the group brief (US government source)."
   },
@@ -1978,7 +1978,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/fiji/",
+   "source_url": "https://web.archive.org/web/20260118232843/https://www.cia.gov/the-world-factbook/countries/fiji/",
    "quote": "approximately 4,000 active Republic of Fiji Military Forces (2025)",
    "method": "Active RFMF personnel as reported by CIA World Factbook."
   },
@@ -2056,7 +2056,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook, Military and Security (Jan 2026)",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/maldives/",
+   "source_url": "https://web.archive.org/web/20260115003127/https://www.cia.gov/the-world-factbook/countries/maldives/",
    "quote": "approximately 3-4,000 active Defense Forces (2025)",
    "method": "Midpoint of Factbook range; MNDF incl. Coast Guard, Marines, Fire and Rescue."
   },
@@ -2147,7 +2147,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook (frozen January 2026 edition)",
-   "source_url": "https://www.cia.gov/the-world-factbook/",
+   "source_url": "https://github.com/factbook/factbook.json",
    "quote": "approximately 2,000 active personnel (2025)",
    "method": "Factbook baseline as given in the g10 brief; no official national active-strength figure could be opened (gov.me unreachable)."
   },
@@ -2160,7 +2160,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/suriname/",
+   "source_url": "https://web.archive.org/web/20260118155641/https://www.cia.gov/the-world-factbook/countries/suriname/",
    "quote": "approximately 2,000 National Army (2025)",
    "method": "CIA approximate figure for the National Army (all services are part of the National Army)."
   },
@@ -2173,7 +2173,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/timor-leste/",
+   "source_url": "https://web.archive.org/web/20260117025949/https://www.cia.gov/the-world-factbook/countries/timor-leste/",
    "quote": "approximately 2,000 Defense Forces (2025)",
    "method": "F-FDTL active personnel as reported by CIA World Factbook."
   },
@@ -2251,7 +2251,7 @@
    "basis": "cia_factbook",
    "as_of": "2023",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/comoros/",
+   "source_url": "https://web.archive.org/web/20260118142548/https://www.cia.gov/the-world-factbook/countries/comoros/",
    "quote": "estimated 600 Defense Force (2023)",
    "method": "CIA World Factbook (Jan 2026) figure, public domain"
   },
@@ -2277,7 +2277,7 @@
    "basis": "cia_factbook",
    "as_of": "2023",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/sao-tome-and-principe/",
+   "source_url": "https://web.archive.org/web/20260116105542/https://www.cia.gov/the-world-factbook/countries/sao-tome-and-principe",
    "quote": "approximately 500 active Armed Forces (2023)",
    "method": "CIA World Factbook (Jan 2026) figure, public domain"
   },
@@ -2303,7 +2303,7 @@
    "basis": "cia_factbook",
    "as_of": "2025",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/antigua-and-barbuda/",
+   "source_url": "https://web.archive.org/web/20260115003123/https://www.cia.gov/the-world-factbook/countries/antigua-and-barbuda/",
    "quote": "approximately 300 active Defense Force personnel (2025)",
    "method": "CIA World Factbook (Jan 2026) figure, public domain"
   },
@@ -2316,7 +2316,7 @@
    "basis": "cia_factbook",
    "as_of": "2024",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/saint-kitts-and-nevis/",
+   "source_url": "https://web.archive.org/web/20260115003121/https://www.cia.gov/the-world-factbook/countries/saint-kitts-and-nevis/",
    "quote": "estimated 200 active Defense Forces (2024)",
    "method": "CIA World Factbook (Jan 2026) figure, public domain"
   },
@@ -2433,7 +2433,7 @@
    "basis": "no_armed_forces",
    "as_of": "2026",
    "source": "CIA World Factbook, Military and Security",
-   "source_url": "https://www.cia.gov/the-world-factbook/countries/mauritius/",
+   "source_url": "https://web.archive.org/web/20260118092211/https://www.cia.gov/the-world-factbook/countries/mauritius/",
    "quote": "No military entry: Mauritius has no standing military; the Special Mobile Force and National Coast Guard are units of the Mauritius Police Force.",
    "method": "No regular armed forces; SMF/NCG are police units and excluded by definition."
   },
@@ -2498,7 +2498,7 @@
    "basis": "no_armed_forces",
    "as_of": "2024",
    "source": "CIA World Factbook (West Bank, 2024); US GAO report GAO-10-505 (May 2010)",
-   "source_url": "https://worldfactbookarchive.org/export/print?codes=WE&end=2024&print=1&start=2024 ; https://www.gao.gov/assets/a304335.html",
+   "source_url": "https://worldfactbookarchive.org/export/print?codes=WE&end=2024&print=1&start=2024",
    "quote": "\"per the Oslo Accords, the Palestinian Authority (PA) is not permitted a conventional military\" / \"including about 11,500 National Security Forces (2024)\" / GAO: \"A lightly armed and equipped gendarmerie-style force ... short of acting as a true military force.\"",
    "method": "The PA has police and security forces, not a military: under Oslo it may not have a conventional military, and the National Security Forces are a lightly armed gendarmerie-style force with no heavy weapons. The definition excludes gendarmerie, so 0; if a non-zero figure is wanted, use 11,500 NSF (2024). The 28,000 parsed also counted police and intelligence services."
   },
