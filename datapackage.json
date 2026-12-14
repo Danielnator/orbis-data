@@ -1,7 +1,7 @@
 {
   "name": "orbis-open-data",
   "title": "Orbis Open Data",
-  "description": "Free datasets on military spending, army size, national power, defense companies and trade dependence. Every figure names its source. CSV and JSON under CC BY 4.0.",
+  "description": "Free datasets on military spending, armies, navies, defense pacts, conscription, arms sales and national power. Every figure names its source. CC BY 4.0.",
   "homepage": "https://learnorbis.com/data",
   "licenses": [
     {
@@ -209,6 +209,419 @@
           {
             "name": "rank_range_high",
             "description": "Worst rank across the same weightings."
+          }
+        ]
+      }
+    },
+    {
+      "name": "defense-pacts",
+      "title": "Defense pacts in force, 2026",
+      "description": "103 defense treaties and arrangements read clause by clause: 34 bind a state to defend another, 69 do not. CSV and JSON, CC BY 4.0.",
+      "path": "data/defense-pacts.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "version": "2026.12",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "description": "Short id of the row."
+          },
+          {
+            "name": "pact",
+            "description": "Name of the treaty or arrangement."
+          },
+          {
+            "name": "kind",
+            "description": "mutual (every party is bound to help every other) or one_way (a protector is bound to defend the protected state)."
+          },
+          {
+            "name": "parties",
+            "description": "The states that are parties, as ISO 3166-1 two-letter codes separated by spaces. Only states in Orbis's list of 196 countries."
+          },
+          {
+            "name": "protector",
+            "description": "For one_way pacts: the state bound to defend."
+          },
+          {
+            "name": "protected",
+            "description": "For one_way pacts: the state that is defended."
+          },
+          {
+            "name": "signed",
+            "description": "Date of signature (a year where the day is not known)."
+          },
+          {
+            "name": "in_force",
+            "description": "Date of entry into force. Empty if the instrument is not in force or the date is unknown."
+          },
+          {
+            "name": "clause",
+            "description": "The article that carries the defense commitment."
+          },
+          {
+            "name": "verdict",
+            "description": "Orbis's reading of the text: binding_in_force, not_binding, dormant, borderline or not_in_force."
+          },
+          {
+            "name": "counted",
+            "description": "true where Orbis counts the row as a defense pact in force between states. This is the list behind the Power Index."
+          },
+          {
+            "name": "confidence",
+            "description": "Orbis's confidence in the reading: high, medium or low."
+          },
+          {
+            "name": "second_check",
+            "description": "text_read_twice (a second run read the clause in the text), checked_without_text (a second run checked status and dates from official summaries) or none."
+          },
+          {
+            "name": "source",
+            "description": "Where the text was read."
+          },
+          {
+            "name": "source_url",
+            "description": "Address of the text."
+          },
+          {
+            "name": "status_url",
+            "description": "Address of the document that shows the current status."
+          }
+        ]
+      }
+    },
+    {
+      "name": "submarines-and-aircraft-carriers",
+      "title": "Submarines and aircraft carriers by country, 2026",
+      "description": "Submarines, nuclear submarines, aircraft carriers and flat-tops of 39 navies, counted class by class from navy sources. CSV and JSON, CC BY 4.0.",
+      "path": "data/submarines-and-aircraft-carriers.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "version": "2026.12",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "description": "Country name."
+          },
+          {
+            "name": "iso2",
+            "description": "ISO 3166-1 two-letter country code."
+          },
+          {
+            "name": "submarines",
+            "description": "Military submarines in commission, nuclear and conventional. Midget submarines under about 150 tonnes are left out (North Korea is the exception). Boats in refit count; boats that have not sailed for years do not."
+          },
+          {
+            "name": "nuclear_submarines",
+            "description": "Of those, nuclear-powered boats."
+          },
+          {
+            "name": "ballistic_missile_submarines",
+            "description": "Of those, boats that carry nuclear ballistic missiles."
+          },
+          {
+            "name": "submarines_range_low",
+            "description": "Low end of the range, where the count is an estimate."
+          },
+          {
+            "name": "submarines_range_high",
+            "description": "High end of the range."
+          },
+          {
+            "name": "submarines_basis",
+            "description": "The kind of document behind the submarine count: navy_list, official_statement, us_government_report, press_quoting_official, press_report or orbis_estimate."
+          },
+          {
+            "name": "submarines_as_of",
+            "description": "The date the submarine count describes."
+          },
+          {
+            "name": "submarines_second_check",
+            "description": "Result of an independent second reading: confirmed, corrected (the corrected value is the one shown), not_verified or none."
+          },
+          {
+            "name": "submarines_source",
+            "description": "The document the submarine count was read from."
+          },
+          {
+            "name": "submarines_source_url",
+            "description": "Where that document is published."
+          },
+          {
+            "name": "aircraft_carriers",
+            "description": "Commissioned ships that the navy itself classes as aircraft carriers and that fly fixed-wing jets."
+          },
+          {
+            "name": "flat_tops",
+            "description": "Aircraft carriers plus helicopter carriers and amphibious assault ships with a full-length flight deck. Transport docks with a landing deck aft are left out."
+          },
+          {
+            "name": "carriers_under_construction",
+            "description": "Aircraft carriers with a hull under construction, not yet commissioned."
+          },
+          {
+            "name": "carriers_as_of",
+            "description": "The date the carrier counts describe."
+          },
+          {
+            "name": "carriers_second_check",
+            "description": "Result of an independent second reading of the carrier counts."
+          },
+          {
+            "name": "carriers_source",
+            "description": "The document the carrier counts were read from."
+          },
+          {
+            "name": "carriers_source_url",
+            "description": "Where that document is published."
+          }
+        ]
+      }
+    },
+    {
+      "name": "military-service",
+      "title": "Mandatory military service by country, 2026",
+      "description": "Length of compulsory military service in 54 countries, each with the law that sets it and proof that the draft is enforced. CSV and JSON, CC BY 4.0.",
+      "path": "data/military-service.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "version": "2026.12",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "description": "Country name."
+          },
+          {
+            "name": "iso2",
+            "description": "ISO 3166-1 two-letter country code."
+          },
+          {
+            "name": "months_men",
+            "description": "Legal length of standard conscript service for men, in months: an ordinary army conscript with a secondary-school education. Days are converted at 30.44 days a month."
+          },
+          {
+            "name": "months_women",
+            "description": "Length for women, in months, where women are drafted. Empty where they are not."
+          },
+          {
+            "name": "women",
+            "description": "drafted, liable_not_called (the law covers women but none are called up), volunteers_only or not_drafted."
+          },
+          {
+            "name": "range_low_months",
+            "description": "Low end of the range, for an estimate."
+          },
+          {
+            "name": "range_high_months",
+            "description": "High end of the range."
+          },
+          {
+            "name": "basis",
+            "description": "The kind of document: law, official_statement, us_government_report, un_report, press_quoting_official or orbis_estimate."
+          },
+          {
+            "name": "law",
+            "description": "The law, decree or article that sets the length."
+          },
+          {
+            "name": "as_of",
+            "description": "The date of the version of the text that was read."
+          },
+          {
+            "name": "second_check",
+            "description": "Result of an independent second reading: confirmed, corrected (the corrected value is the one shown), not_verified or none."
+          },
+          {
+            "name": "source",
+            "description": "The document the length was read from."
+          },
+          {
+            "name": "source_url",
+            "description": "Where that document is published."
+          }
+        ]
+      }
+    },
+    {
+      "name": "countries-without-an-army",
+      "title": "Countries without an army, 2026",
+      "description": "The 21 states with no armed forces: since when, on what legal basis, who defends each one and which armed units it keeps. CSV and JSON, CC BY 4.0.",
+      "path": "data/countries-without-an-army.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "version": "2026.12",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "description": "Country name."
+          },
+          {
+            "name": "iso2",
+            "description": "ISO 3166-1 two-letter country code."
+          },
+          {
+            "name": "population",
+            "description": "Population in 2025 (UN World Population Prospects 2024, medium variant)."
+          },
+          {
+            "name": "status",
+            "description": "no_armed_forces, or borderline where a small guard unit has military status."
+          },
+          {
+            "name": "without_armed_forces_since",
+            "description": "The year the armed forces were abolished or dissolved, or never where the state has had none since independence. Empty for Monaco, which keeps a small military corps."
+          },
+          {
+            "name": "legal_basis",
+            "description": "The article of the constitution or the law that bans or abolished the army. Empty where no rule exists."
+          },
+          {
+            "name": "defense",
+            "description": "Who defends the state: defense_treaty, arrangement or none."
+          },
+          {
+            "name": "defended_by",
+            "description": "The partner, the partners or the treaty body, named. Empty where there is none."
+          },
+          {
+            "name": "defense_arrangement",
+            "description": "The treaty or arrangement, named."
+          },
+          {
+            "name": "second_check",
+            "description": "Result of an independent second reading: confirmed, corrected, not_verified or none."
+          },
+          {
+            "name": "source",
+            "description": "The document that carries the legal basis or the statement that the state has no military."
+          },
+          {
+            "name": "source_url",
+            "description": "Where that document is published."
+          },
+          {
+            "name": "defense_source",
+            "description": "The document that carries the defense arrangement."
+          },
+          {
+            "name": "defense_source_url",
+            "description": "Where that document is published."
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-arms-sales-and-military-aid",
+      "title": "US arms sales and military aid by country",
+      "description": "US Foreign Military Sales, the sales proposed to Congress in 2025 and 2026, and US military aid, for 189 countries. CSV and JSON, CC BY 4.0.",
+      "path": "data/us-arms-sales-and-military-aid.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "version": "2026.12",
+      "schema": {
+        "fields": [
+          {
+            "name": "country",
+            "description": "Country name."
+          },
+          {
+            "name": "iso2",
+            "description": "ISO 3166-1 two-letter country code."
+          },
+          {
+            "name": "fms_agreements_fy2020_2024_usd",
+            "description": "Foreign Military Sales agreements signed in US fiscal years 2020 to 2024, in US dollars of each year."
+          },
+          {
+            "name": "fms_agreements_fy2024_usd",
+            "description": "Foreign Military Sales agreements signed in fiscal year 2024 (October 2023 to September 2024)."
+          },
+          {
+            "name": "fms_agreements_since_1950_usd",
+            "description": "Foreign Military Sales agreements signed from fiscal year 1950 to 2024, in US dollars of each year."
+          },
+          {
+            "name": "proposed_sales_2025_usd",
+            "description": "Possible sales notified to Congress in calendar 2025: offers, not contracts. The sum of the new notifications in the notifications file; amendments to earlier cases are left out."
+          },
+          {
+            "name": "proposed_sales_2025_count",
+            "description": "Number of those notifications."
+          },
+          {
+            "name": "proposed_sales_2026_usd",
+            "description": "Possible sales notified to Congress in 2026, up to the date in notifications_through."
+          },
+          {
+            "name": "proposed_sales_2026_count",
+            "description": "Number of those notifications."
+          },
+          {
+            "name": "military_aid_fy2024_usd",
+            "description": "US military assistance obligated in fiscal year 2024."
+          },
+          {
+            "name": "military_aid_fy2015_2024_usd",
+            "description": "US military assistance obligated in fiscal years 2015 to 2024, in US dollars of each year."
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-arms-sales-and-military-aid-notifications",
+      "title": "US arms sales and military aid by country: every proposed sale, one row per notification",
+      "path": "data/us-arms-sales-and-military-aid-notifications.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "version": "2026.12",
+      "schema": {
+        "fields": [
+          {
+            "name": "date",
+            "description": "Date of the release, or the date the notification was delivered to Congress where no release was published."
+          },
+          {
+            "name": "buyer",
+            "description": "The buyer as the release names it."
+          },
+          {
+            "name": "iso2",
+            "description": "ISO 3166-1 two-letter code of the buyer. Empty for NATO agencies and groups of countries."
+          },
+          {
+            "name": "transmittal",
+            "description": "Transmittal number of the notification, where known."
+          },
+          {
+            "name": "item",
+            "description": "What is offered."
+          },
+          {
+            "name": "value_usd",
+            "description": "Estimated total cost in US dollars, as notified."
+          },
+          {
+            "name": "amendment",
+            "description": "true where the notification changes an earlier case (section 36(b)(5) of the Arms Export Control Act). The value is then the increase, and the row stays out of the country totals. The list of amendments is not complete."
+          },
+          {
+            "name": "emergency",
+            "description": "true where the sale was approved under an emergency determination, without the review period."
+          },
+          {
+            "name": "second_check",
+            "description": "Result of an independent second reading of the row: confirmed, corrected, not_verified or none."
+          },
+          {
+            "name": "source",
+            "description": "The release or document the row was read from."
+          },
+          {
+            "name": "source_url",
+            "description": "Where it is published."
           }
         ]
       }

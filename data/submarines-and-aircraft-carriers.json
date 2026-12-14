@@ -1,0 +1,3086 @@
+{
+ "dataset": "submarines-and-aircraft-carriers",
+ "title": "Submarines and aircraft carriers by country, 2026",
+ "description": "Submarines, nuclear submarines, aircraft carriers and flat-tops of 39 navies, counted class by class from navy sources. CSV and JSON, CC BY 4.0.",
+ "version": "2026.12",
+ "released": "2026-12-14",
+ "publisher": "Orbis (Ruminski Labs OÜ)",
+ "url": "https://learnorbis.com/data/submarines-and-aircraft-carriers",
+ "repository": "https://github.com/Danielnator/orbis-data",
+ "license": "CC BY 4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "license_note": "Orbis's compilation, estimates and calculations are licensed under CC BY 4.0. Each row names the public document or open dataset its figure comes from. Credit that original source as well when you rely on a single figure.",
+ "citation": "Orbis (2026). Submarines and aircraft carriers by country, 2026, version 2026.12 [Data set]. https://learnorbis.com/data/submarines-and-aircraft-carriers. Licensed under CC BY 4.0.",
+ "columns": [
+  {
+   "name": "country",
+   "description": "Country name."
+  },
+  {
+   "name": "iso2",
+   "description": "ISO 3166-1 two-letter country code."
+  },
+  {
+   "name": "submarines",
+   "description": "Military submarines in commission, nuclear and conventional. Midget submarines under about 150 tonnes are left out (North Korea is the exception). Boats in refit count; boats that have not sailed for years do not."
+  },
+  {
+   "name": "nuclear_submarines",
+   "description": "Of those, nuclear-powered boats."
+  },
+  {
+   "name": "ballistic_missile_submarines",
+   "description": "Of those, boats that carry nuclear ballistic missiles."
+  },
+  {
+   "name": "submarines_range_low",
+   "description": "Low end of the range, where the count is an estimate."
+  },
+  {
+   "name": "submarines_range_high",
+   "description": "High end of the range."
+  },
+  {
+   "name": "submarines_basis",
+   "description": "The kind of document behind the submarine count: navy_list, official_statement, us_government_report, press_quoting_official, press_report or orbis_estimate."
+  },
+  {
+   "name": "submarines_as_of",
+   "description": "The date the submarine count describes."
+  },
+  {
+   "name": "submarines_second_check",
+   "description": "Result of an independent second reading: confirmed, corrected (the corrected value is the one shown), not_verified or none."
+  },
+  {
+   "name": "submarines_source",
+   "description": "The document the submarine count was read from."
+  },
+  {
+   "name": "submarines_source_url",
+   "description": "Where that document is published."
+  },
+  {
+   "name": "aircraft_carriers",
+   "description": "Commissioned ships that the navy itself classes as aircraft carriers and that fly fixed-wing jets."
+  },
+  {
+   "name": "flat_tops",
+   "description": "Aircraft carriers plus helicopter carriers and amphibious assault ships with a full-length flight deck. Transport docks with a landing deck aft are left out."
+  },
+  {
+   "name": "carriers_under_construction",
+   "description": "Aircraft carriers with a hull under construction, not yet commissioned."
+  },
+  {
+   "name": "carriers_as_of",
+   "description": "The date the carrier counts describe."
+  },
+  {
+   "name": "carriers_second_check",
+   "description": "Result of an independent second reading of the carrier counts."
+  },
+  {
+   "name": "carriers_source",
+   "description": "The document the carrier counts were read from."
+  },
+  {
+   "name": "carriers_source_url",
+   "description": "Where that document is published."
+  },
+  {
+   "name": "submarine_classes",
+   "description": "The submarine fleet class by class: boats, propulsion and role."
+  },
+  {
+   "name": "submarines_quote",
+   "description": "The sentence or list that carries the submarine count."
+  },
+  {
+   "name": "submarines_method",
+   "description": "How an estimate was built, or what a reader should know about the count."
+  },
+  {
+   "name": "ships",
+   "description": "Every carrier and flat-top by name: type, year of commissioning, propulsion and status."
+  },
+  {
+   "name": "carriers_quote",
+   "description": "The sentence or list that carries the carrier counts."
+  },
+  {
+   "name": "carriers_note",
+   "description": "What a reader should know about the carrier counts."
+  },
+  {
+   "name": "submarine_changes",
+   "description": "Boats that entered or left service in 2025 and 2026, with the source."
+  },
+  {
+   "name": "submarines_second_source",
+   "description": "A second document for the submarine count, where the second reading found one."
+  },
+  {
+   "name": "submarines_second_source_url",
+   "description": "Where that document is published."
+  },
+  {
+   "name": "carriers_second_source",
+   "description": "A second document for the carrier counts."
+  },
+  {
+   "name": "carriers_second_source_url",
+   "description": "Where that document is published."
+  }
+ ],
+ "left_out": {
+  "submarines": [
+   {
+    "name": "Venezuela",
+    "iso2": "VE",
+    "decision": "out",
+    "why": "Both boats exist on paper. No official document says either is still in commission, analysts believe neither sails, and nothing was found on them after January 2026. Argentina's ARA Salta and Romania's Delfinul, which do not sail either, were already left out.",
+    "source": "Breaking Defense, 'As US military boosts posture in Caribbean, how does Venezuela's navy stack up?'",
+    "url": "https://breakingdefense.com/2025/10/as-us-military-boosts-posture-in-caribbean-how-does-venezuelas-navy-stack-up/"
+   },
+   {
+    "name": "Iran",
+    "iso2": "IR",
+    "decision": "unclear",
+    "why": "Iran is left out: the US says all its submarines are gone, Iran says its small submarines are still at sea, and no loss list exists.",
+    "source": "White House press briefing by Karoline Leavitt, April 8, 2026 (Rev transcript)",
+    "url": "https://www.rev.com/transcripts/karoline-leavitt-white-house-press-briefing-on-4-08-26"
+   },
+   {
+    "name": "Argentina",
+    "iso2": "AR",
+    "decision": "unclear",
+    "why": "Argentina has had no operational submarine since the loss of ARA San Juan in 2017.",
+    "source": "Zona Militar, April 29, 2026, on Report 145 of the chief of cabinet (the sentence is the outlet's own wording; web.archive.org copy)",
+    "url": "http://web.archive.org/web/20260429150344/https://www.zona-militar.com/2026/04/29/informe-n145-de-la-jgm-la-armada-argentina-espera-de-una-decision-para-avanzar-con-la-compra-de-nuevos-submarinos/"
+   },
+   {
+    "name": "Thailand",
+    "iso2": "TH",
+    "decision": "out",
+    "why": "Thailand has one S26T submarine on order from China, due by the end of 2028. Nothing found shows a submarine in service in December 2026.",
+    "source": "The Nation (Thailand), on the contract signed by the Royal Thai Navy commander",
+    "url": "https://www.nationthailand.com/news/general/40055574"
+   },
+   {
+    "name": "Romania",
+    "iso2": "RO",
+    "decision": "unclear",
+    "why": "Delfinul is still in the navy's inventory but has not sailed for decades. No official decision to strike it, and no 2026 statement, was found, so its formal status is open.",
+    "source": "Digi24",
+    "url": "https://www.digi24.ro/stiri/fortele-navale-romane-vor-sa-cumpere-submarine-si-vehicule-amfibii-de-asalt-2234307"
+   },
+   {
+    "name": "Ukraine",
+    "iso2": "UA",
+    "decision": "out",
+    "why": "Asked whether Ukraine will have a submarine, the navy commander said 'We are thinking about it' and that submarines should be part of the navy, so it had none in 2024. No later acquisition was found.",
+    "source": "Gordon, quoting the Ukrainian navy commander, Vice Admiral Oleksii Neizhpapa",
+    "url": "https://gordonua.com/ukr/news/military-actions/nejizhpapa-pidvodnij-choven-neobkhidnij-dlja-nas-mi-dumajemo-pro-tse-1712440.html"
+   },
+   {
+    "name": "Philippines",
+    "iso2": "PH",
+    "decision": "out",
+    "why": "The purchase is still a plan. No contract or delivery was found up to December 2026.",
+    "source": "Philippine News Agency, quoting the armed forces chief, Gen. Romeo Brawner Jr. (copy on GlobalSecurity.org)",
+    "url": "https://www.globalsecurity.org/military/library/news/2025/02/mil-250212-pna02.htm"
+   },
+   {
+    "name": "Morocco",
+    "iso2": "MA",
+    "decision": "out",
+    "why": "Press report; no signed contract was found up to December 2026.",
+    "source": "Bladi.net",
+    "url": "https://en.bladi.net/morocco-seeks-first-submarines-sparking-naval-race-algeria,113410.html"
+   },
+   {
+    "name": "Saudi Arabia",
+    "iso2": "SA",
+    "decision": "out",
+    "why": "Talks on a first purchase were reported in 2026; no contract was found.",
+    "source": "Army Recognition",
+    "url": "https://www.armyrecognition.com/news/navy-news/2026/saudi-arabia-continues-talks-with-fincantieri-on-todaro-class-to-acquire-first-submarines"
+   },
+   {
+    "name": "Nigeria",
+    "iso2": "NG",
+    "decision": "out",
+    "why": "The search summary of this article says Nigeria has no submarine and plans to buy one. No later purchase was found.",
+    "source": "The Guardian (Nigeria), quoting the navy's information director",
+    "url": "https://guardian.ng/news/nigerian-millitary-misses-out-on-global-race-for-submarines/"
+   },
+   {
+    "name": "Croatia",
+    "iso2": "HR",
+    "decision": "out",
+    "why": "Croatia's only submarine, Velebit, weighed about 90 tonnes, was taken ashore in 2005 and was formally given to a museum.",
+    "source": "Novi list",
+    "url": "https://www.novilist.hr/novosti/hrvatska/p-01-velebit-gdje-je-nestala-jedina-hrvatska-podmornica/"
+   },
+   {
+    "name": "Bulgaria",
+    "iso2": "BG",
+    "decision": "out",
+    "why": "The last boat is a museum ship. In the same article the defence minister says there is no money for new submarines.",
+    "source": "Bulgarian National Radio",
+    "url": "https://bnrnews.bg/en/post/134847/bulgaria-does-not-plan-to-purchase-submarines-by-2032"
+   },
+   {
+    "name": "Denmark",
+    "iso2": "DK",
+    "decision": "out",
+    "why": "Denmark gave up its submarines in 2004. No purchase was found up to December 2026.",
+    "source": "Maritime Danmark",
+    "url": "https://www.maritimedanmark.dk/ubade-kan-vaere-pa-vej-tiltage-i-sovaernet"
+   }
+  ],
+  "carriers": [
+   {
+    "name": "Qatar",
+    "iso2": "QA",
+    "decision": "out",
+    "why": "Al Fulk is a transport dock with a gun on the bow, not a ship with a full-length flight deck. Transport docks are not counted for any navy.",
+    "source": "Article on Al Fulk at DIMDEX 2026, Army Recognition",
+    "url": "https://www.armyrecognition.com/archives/archives-defense-exhibitions/2026-archives-news-defense-exhibitions/dimdex-2026/qatars-al-fulk-warship-captain-reveals-weapons-missions-and-power"
+   },
+   {
+    "name": "Netherlands",
+    "iso2": "NL",
+    "decision": "out",
+    "source": "NAVO-taak Zr.Ms. Johan de Witt zit erop, Ministerie van Defensie",
+    "url": "https://www.defensie.nl/nieuws/20251114-navo-taak-zrms-johan-de-witt-zit-erop"
+   },
+   {
+    "name": "Singapore",
+    "iso2": "SG",
+    "decision": "out",
+    "source": "Written reply by the Minister for Defence, MINDEF",
+    "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/5mar26-pq/"
+   },
+   {
+    "name": "Iran",
+    "iso2": "IR",
+    "decision": "out",
+    "why": "Iran's drone carrier Shahid Bagheri was struck and set on fire by US forces in March 2026; whether it sank is not confirmed.",
+    "source": "CENTCOM releases footage showing strike on Iran's drone carrier, Naval News",
+    "url": "https://www.navalnews.com/naval-news/2026/03/centcom-releases-footage-showing-strike-on-irans-drone-carrier/"
+   },
+   {
+    "name": "Portugal",
+    "iso2": "PT",
+    "decision": "out",
+    "source": "D. João II meets recovery-plan targets, Poder Naval",
+    "url": "https://www.naval.com.br/blog/2026/11/28/d-joao-ii-cumpre-metas-do-prr-e-tem-chegada-a-lisboa-prevista-para-abril-de-2027/"
+   },
+   {
+    "name": "Philippines",
+    "iso2": "PH",
+    "decision": "out",
+    "source": "PH Navy launches 3rd landing dock in Indonesian shipyard, Philippine News Agency (GlobalSecurity.org copy)",
+    "url": "https://www.globalsecurity.org/military/library/news/2026/07/mil-260706-pna02.htm"
+   }
+  ]
+ },
+ "rows": [
+  {
+   "country": "North Korea",
+   "iso2": "KP",
+   "submarines": 70,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "orbis_estimate",
+   "submarines_as_of": "September 2021",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "North Korea Military Power, Defense Intelligence Agency, 2021",
+   "submarines_source_url": "https://web.archive.org/web/20221213214259/https://www.dia.mil/Portals/110/Documents/News/North_Korea_Military_Power.pdf",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Attack, coastal and midget boats (the DIA gives no split by class)",
+     "boats": 70,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Romeo-class and Sang-O class boats are named in the report, without numbers"
+    }
+   ],
+   "submarines_quote": "North Korea has about 70 diesel-electric attack, coastal, and midget class submarines in service divided between both coasts.",
+   "submarines_method": "The US Defense Intelligence Agency's figure of about 70, used as published. It includes midget and coastal boats; no class breakdown is public. South Korea's Ministry of Unification gave the same figure in September 2026. The figure is a US intelligence estimate from 2021 and includes midget submarines.",
+   "submarine_changes": null,
+   "submarines_second_source": "North Korea Information Portal, Ministry of Unification of South Korea (text dated September 2026; table from the 2022 Defense White Paper, p. 334)",
+   "submarines_second_source_url": "https://nkinfo.unikorea.go.kr/nkp/pge/view.do?menuId=MR107",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "China",
+   "iso2": "CN",
+   "submarines": 65,
+   "nuclear_submarines": 14,
+   "ballistic_missile_submarines": 6,
+   "submarines_range_low": 61,
+   "submarines_range_high": 70,
+   "submarines_basis": "orbis_estimate",
+   "submarines_as_of": "March 2, 2026",
+   "submarines_second_check": "corrected",
+   "submarines_source": "Testimony of RADM Mike Brookes, Commander, Office of Naval Intelligence, US-China Economic and Security Review Commission",
+   "submarines_source_url": "https://www.uscc.gov/sites/default/files/2026-03/RADM_Brookes_Testimony.pdf",
+   "aircraft_carriers": 3,
+   "flat_tops": 7,
+   "carriers_under_construction": 1,
+   "carriers_as_of": "November 10, 2025",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Statement of the Chinese navy spokesman, China Daily, Fujian Provincial People's Government",
+   "carriers_source_url": "https://www.fujian.gov.cn/english/news/202511/t20251110_7032193.htm",
+   "submarine_classes": [
+    {
+     "class": "Type 094 (Jin)",
+     "boats": 6,
+     "propulsion": "nuclear",
+     "role": "ballistic missile"
+    },
+    {
+     "class": "Nuclear attack boats (SSN)",
+     "boats": 6,
+     "propulsion": "nuclear",
+     "role": "attack"
+    },
+    {
+     "class": "Type 093B (Shang III), guided missile (SSGN)",
+     "boats": 2,
+     "propulsion": "nuclear",
+     "role": "guided missile",
+     "names": "the source says 'at least two'"
+    },
+    {
+     "class": "Yuan, Song and other conventional boats",
+     "boats": 50,
+     "propulsion": "diesel-electric, part of them with AIP",
+     "role": "attack",
+     "names": "the source says 'more than 50'"
+    }
+   ],
+   "submarines_quote": "China currently operates one of the world's largest submarine fleets with over 60 submarines. This includes six nuclear-powered attack submarines (SSN) providing the offensive backbone, at least two nuclear-powered guided missile submarines (SSGN) for precision strike, six nuclear-powered ballistic missile submarines (SSBN) ensuring nuclear deterrence, and more than 50 diesel-electric submarines (SS/SSP)",
+   "submarines_method": "China publishes no fleet list. US naval intelligence told a congressional commission in March 2026 that China has \"over 60\" submarines: 6 nuclear attack boats, at least 2 nuclear guided-missile boats, 6 ballistic-missile boats and more than 50 diesel-electric boats. Those parts add up to at least 65. The high end is the same testimony's projection of roughly 70 by 2027. China publishes no fleet list; this is a minimum added up from US Navy intelligence testimony of March 2026.",
+   "submarine_changes": null,
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": [
+    {
+     "name": "Liaoning",
+     "hull": "16",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2012",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2025/11/chinese-navy-takes-aircraft-carrier-fujian-into-active-service-in-hainan/"
+    },
+    {
+     "name": "Shandong",
+     "hull": "17",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2019",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2025/11/chinese-navy-takes-aircraft-carrier-fujian-into-active-service-in-hainan/"
+    },
+    {
+     "name": "Fujian",
+     "hull": "18",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2025",
+     "propulsion": "conventional",
+     "status": "in commission (since November 5, 2025)",
+     "source": "China Daily quoting Senior Captain Leng Guowei, on the Fujian provincial government site",
+     "url": "https://www.fujian.gov.cn/english/news/202511/t20251110_7032193.htm"
+    },
+    {
+     "name": "Hainan",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2021",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "China Daily, on the Chinese military's site",
+     "url": "http://eng.chinamil.com.cn/OPINIONS_209196/Opinions_209197/16400578.html"
+    },
+    {
+     "name": "Guangxi",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2022",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "China Daily, on the Chinese military's site",
+     "url": "http://eng.chinamil.com.cn/OPINIONS_209196/Opinions_209197/16400578.html"
+    },
+    {
+     "name": "Anhui",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2022",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "China Daily, on the Chinese military's site",
+     "url": "http://eng.chinamil.com.cn/OPINIONS_209196/Opinions_209197/16400578.html"
+    },
+    {
+     "name": "Hubei",
+     "hull": "34",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2025",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "China Daily, on the Chinese military's site",
+     "url": "http://eng.chinamil.com.cn/OPINIONS_209196/Opinions_209197/16400578.html"
+    },
+    {
+     "name": "Type 004 (unnamed)",
+     "type": "aircraft carrier",
+     "counts_as": "building",
+     "propulsion": "probably nuclear, not confirmed by China",
+     "status": "under construction in dry dock at Dalian",
+     "source": "The Aviationist",
+     "url": "https://theaviationist.com/2026/11/16/chinas-fourth-aircraft-carrier-satellite-images/"
+    }
+   ],
+   "carriers_quote": "Bearing the hull number 18, the Fujian is one of the country's three carriers currently in service.",
+   "carriers_note": "China's navy said on December 6, 2026 that Sichuan, its first Type 076 amphibious assault ship, will enter service soon; it is not counted here.",
+   "carriers_second_source": "Report on the Chinese navy's press conference of December 6, 2026, Science and Technology Daily",
+   "carriers_second_source_url": "https://www.stdaily.com/web/gdxw/2026-12/07/content_625956.html"
+  },
+  {
+   "country": "United States",
+   "iso2": "US",
+   "submarines": 64,
+   "nuclear_submarines": 64,
+   "ballistic_missile_submarines": 14,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "navy_list",
+   "submarines_as_of": "November 12, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Naval Vessel Register, Ship Battle Forces, US Navy (NAVSEA)",
+   "submarines_source_url": "https://www.nvr.navy.mil/nvr/getpage.htm?pagetype=shipbattleforce",
+   "aircraft_carriers": 11,
+   "flat_tops": 20,
+   "carriers_under_construction": 3,
+   "carriers_as_of": "December 7, 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Naval Vessel Register, ships in commission, US Navy",
+   "carriers_source_url": "https://www.nvr.navy.mil/nvr/getpage.htm?pagetype=activeincommission",
+   "submarine_classes": [
+    {
+     "class": "Ohio (SSBN)",
+     "boats": 14,
+     "propulsion": "nuclear",
+     "role": "ballistic missile",
+     "names": "SSBN 730-743"
+    },
+    {
+     "class": "Ohio (SSGN)",
+     "boats": 3,
+     "propulsion": "nuclear",
+     "role": "guided missile",
+     "names": "SSGN 726 Ohio, 727 Michigan, 728 Florida. SSGN 729 Georgia is in 'stand down' and is not counted"
+    },
+    {
+     "class": "Virginia",
+     "boats": 26,
+     "propulsion": "nuclear",
+     "role": "attack",
+     "names": "SSN 774-799"
+    },
+    {
+     "class": "Los Angeles",
+     "boats": 18,
+     "propulsion": "nuclear",
+     "role": "attack",
+     "names": "The battle force page gives the number 18, not the names. The in-commission list has 24 boats, 6 of them in 'stand down' (Helena, Newport News, San Juan, Pasadena, Topeka, Alexandria)"
+    },
+    {
+     "class": "Seawolf",
+     "boats": 3,
+     "propulsion": "nuclear",
+     "role": "attack",
+     "names": "SSN 21 Seawolf, 22 Connecticut, 23 Jimmy Carter"
+    }
+   ],
+   "submarines_quote": "Submarines: SSBN 726 - 14; SSGN 726 - 3; SSN 21 - 3; SSN 688 - 18; SSN 774 - 26. Site Updated: 11/12/2026",
+   "submarines_method": "64 is the Navy's battle force count: 14 ballistic-missile boats, 3 guided-missile boats and 47 attack boats. Seven more boats are formally in commission while they are being retired.",
+   "submarine_changes": [
+    {
+     "date": "2026-04-25",
+     "event": "USS Idaho (SSN 799) commissioned, the 26th Virginia-class boat",
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/04/u-s-navy-commissions-26th-virginia-class-submarine-uss-idaho-ssn-799/"
+    },
+    {
+     "date": "2026-06-29",
+     "event": "USS Alexandria (SSN 757) inactivation ceremony",
+     "source": "US Navy release on DVIDS",
+     "url": "https://www.dvidshub.net/news/569094/uss-alexandria-ssn-757-holds-inactivation-ceremony"
+    },
+    {
+     "date": "2026-07-27",
+     "event": "USS Georgia (SSGN 729) returned from its last deployment; inactivation at Norfolk planned for July 2027. The register lists it in 'stand down'",
+     "source": "The War Zone, quoting a Submarine Group 10 spokesperson",
+     "url": "https://www.twz.com/sea/prized-ohio-class-guided-missile-submarine-uss-georgia-heading-into-retirement"
+    },
+    {
+     "date": "2026-08-06",
+     "event": "USS San Juan (SSN 751) decommissioning ceremony",
+     "source": "Stars and Stripes, quoting the Navy",
+     "url": "https://www.stripes.com/branches/navy/2026-08-07/navy-decommissions-submarine-uss-san-juan-22484496.html"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": [
+    {
+     "name": "USS Nimitz",
+     "hull": "CVN 68",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "1975",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5151"
+    },
+    {
+     "name": "USS Dwight D. Eisenhower",
+     "hull": "CVN 69",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "1977",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5293"
+    },
+    {
+     "name": "USS Carl Vinson",
+     "hull": "CVN 70",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "1982",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5294"
+    },
+    {
+     "name": "USS Theodore Roosevelt",
+     "hull": "CVN 71",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "1986",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5295"
+    },
+    {
+     "name": "USS Abraham Lincoln",
+     "hull": "CVN 72",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "1989",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5296"
+    },
+    {
+     "name": "USS George Washington",
+     "hull": "CVN 73",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "1992",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5297"
+    },
+    {
+     "name": "USS John C. Stennis",
+     "hull": "CVN 74",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "1995",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5298"
+    },
+    {
+     "name": "USS Harry S. Truman",
+     "hull": "CVN 75",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "1998",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5299"
+    },
+    {
+     "name": "USS Ronald Reagan",
+     "hull": "CVN 76",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2003",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=5300"
+    },
+    {
+     "name": "USS George H.W. Bush",
+     "hull": "CVN 77",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2009",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=75"
+    },
+    {
+     "name": "USS Gerald R. Ford",
+     "hull": "CVN 78",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2017",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=4524"
+    },
+    {
+     "name": "USS Wasp",
+     "hull": "LHD 1",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "1989",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2390"
+    },
+    {
+     "name": "USS Essex",
+     "hull": "LHD 2",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "1992",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2391"
+    },
+    {
+     "name": "USS Kearsarge",
+     "hull": "LHD 3",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "1993",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2392"
+    },
+    {
+     "name": "USS Boxer",
+     "hull": "LHD 4",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "1995",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2393"
+    },
+    {
+     "name": "USS Bataan",
+     "hull": "LHD 5",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "1997",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2394"
+    },
+    {
+     "name": "USS Iwo Jima",
+     "hull": "LHD 7",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2001",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=2396"
+    },
+    {
+     "name": "USS Makin Island",
+     "hull": "LHD 8",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2009",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=81"
+    },
+    {
+     "name": "USS America",
+     "hull": "LHA 6",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2014",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=22"
+    },
+    {
+     "name": "USS Tripoli",
+     "hull": "LHA 7",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2020",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3925"
+    },
+    {
+     "name": "John F. Kennedy",
+     "hull": "CVN 79",
+     "type": "aircraft carrier",
+     "counts_as": "building",
+     "propulsion": "nuclear",
+     "status": "launched 2019 (keel laid 2015); placed in service November 26, 2025 before delivery; not delivered, not commissioned",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3971"
+    },
+    {
+     "name": "Enterprise",
+     "hull": "CVN 80",
+     "type": "aircraft carrier",
+     "counts_as": "building",
+     "propulsion": "nuclear",
+     "status": "under construction (keel laid August 27, 2022)",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=3927"
+    },
+    {
+     "name": "Doris Miller",
+     "hull": "CVN 81",
+     "type": "aircraft carrier",
+     "counts_as": "building",
+     "propulsion": "nuclear",
+     "status": "under construction (keel laid December 5, 2026)",
+     "source": "Naval Vessel Register, US Navy (NAVSEA)",
+     "url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=7675"
+    }
+   ],
+   "carriers_quote": "Aircraft Carriers: CVN 68 class, 10; CVN 78 class, 1. Amphibious Warfare Ships: LHA 6 class, 2; LHD 1 class, 7.",
+   "carriers_note": "The keel of a third Ford-class ship now in the yard, Doris Miller, was laid on December 5, 2026.",
+   "carriers_second_source": "Naval Vessel Register, ship page of Doris Miller (CVN 81), US Navy",
+   "carriers_second_source_url": "https://www.nvr.navy.mil/nvr/getHull.htm?shipId=7675"
+  },
+  {
+   "country": "Russia",
+   "iso2": "RU",
+   "submarines": 56,
+   "nuclear_submarines": 37,
+   "ballistic_missile_submarines": 13,
+   "submarines_range_low": 56,
+   "submarines_range_high": 70,
+   "submarines_basis": "orbis_estimate",
+   "submarines_as_of": "December 14, 2026",
+   "submarines_second_check": "not_verified",
+   "submarines_source": "Flag-raising ceremony on the nuclear-powered submarine Perm, President of Russia (supports only the added boat, not the total)",
+   "submarines_source_url": "http://www.special.kremlin.ru/events/president/news/81370",
+   "aircraft_carriers": 1,
+   "flat_tops": 1,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "December 2025",
+   "carriers_second_check": "not_verified",
+   "carriers_source": "Article on the carrier's fate, Zvezda weekly (Russian Defence Ministry media)",
+   "carriers_source_url": "https://zvezdaweekly.ru/news/20251241614-WaCMH.html",
+   "submarine_classes": [
+    {
+     "class": "Borei and Borei-A",
+     "boats": 8,
+     "propulsion": "nuclear",
+     "role": "ballistic missile",
+     "names": "Yury Dolgoruky, Alexander Nevsky, Vladimir Monomakh, Knyaz Vladimir, Knyaz Oleg, Generalissimus Suvorov, Imperator Alexander III, Knyaz Pozharsky"
+    },
+    {
+     "class": "Delta IV",
+     "boats": 5,
+     "propulsion": "nuclear",
+     "role": "ballistic missile",
+     "names": "number not confirmed in an allowed document"
+    },
+    {
+     "class": "Yasen and Yasen-M",
+     "boats": 6,
+     "propulsion": "nuclear",
+     "role": "attack",
+     "names": "Severodvinsk, Kazan, Novosibirsk, Krasnoyarsk, Arkhangelsk, Perm"
+    },
+    {
+     "class": "Other nuclear boats (Oscar II, Akula, Sierra, Victor III): remainder of the table's figure",
+     "boats": 18,
+     "propulsion": "nuclear",
+     "role": "attack",
+     "names": "not confirmed boat by boat"
+    },
+    {
+     "class": "Conventional boats (Kilo, Improved Kilo, Lada): remainder of the table's figure",
+     "boats": 19,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "not confirmed boat by boat"
+    }
+   ],
+   "submarines_quote": "«Пермь» стал уже пятым подводным крейсером проекта «Ясень-М», который поставлен флоту",
+   "submarines_method": "Russia publishes no fleet list. The figure is Orbis's count of November 2026 (55) plus Perm, which entered service on November 27, 2026. Lists that include boats in reserve reach about 70. The 13 ballistic-missile boats are the count of the US Congressional Research Service (May 2026). Russia publishes no fleet list, so this is an estimate; outside counts run higher when boats in reserve are included.",
+   "submarine_changes": [
+    {
+     "date": "2025-07-24",
+     "event": "Knyaz Pozharsky (Borei-A) entered service",
+     "source": "Kremlin transcript on GlobalSecurity.org",
+     "url": "https://www.globalsecurity.org/wmd/library/news/russia/2025/07/russia-250724-kremlin02.htm"
+    },
+    {
+     "date": "2025-12-16",
+     "event": "Velikiye Luki (Lada class) entered service",
+     "source": "Izvestia",
+     "url": "https://iz.ru/2009321/andreevskii-flag-podniali-na-dizel-elektricheskoi-podlodke-velikie-luki-izi"
+    },
+    {
+     "date": "2026-11-27",
+     "event": "Perm (Yasen-M) entered service",
+     "source": "President of Russia",
+     "url": "http://www.special.kremlin.ru/events/president/news/81370"
+    }
+   ],
+   "submarines_second_source": "Russia's Nuclear Weapons, Congressional Research Service, IF12672, May 27, 2026",
+   "submarines_second_source_url": "https://www.everycrsreport.com/files/2026-05-27_IF12672_25c6e3a8d3ac199781b27c13fe5da5547ce070b7.html",
+   "ships": [
+    {
+     "name": "Admiral Kuznetsov",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "1991",
+     "propulsion": "conventional",
+     "status": "in refit at Murmansk, work stopped in 2025, future undecided",
+     "source": "PostNauka",
+     "url": "https://postnews.ru/a/41095"
+    }
+   ],
+   "carriers_quote": "по решению Минобороны все работы на «Адмирале Кузнецове» вообще свёрнуты на неопределённый срок",
+   "carriers_note": "Admiral Kuznetsov has not sailed since 2017 and repair work has stopped. It is counted because no order removing it from the navy has been published.",
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Japan",
+   "iso2": "JP",
+   "submarines": 25,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "navy_list",
+   "submarines_as_of": "March 31, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Unit list of the Submarine Force, Japan Maritime Self-Defense Force (archived March 10, 2026), plus the Chogei release; the division page is https://web.archive.org/web/20260226134525/https://www.mod.go.jp/msdf/sbf/subordinate/1tsd.html",
+   "submarines_source_url": "https://web.archive.org/web/20260310003016/https://www.mod.go.jp/msdf/sbf/subordinate/index.html",
+   "aircraft_carriers": 0,
+   "flat_tops": 4,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "March 23, 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Answer of the Maritime Staff Office public affairs office, Norimono News",
+   "carriers_source_url": "https://trafficnews.jp/post/647853/2",
+   "submarine_classes": [
+    {
+     "class": "Taigei",
+     "boats": 5,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Taigei, Hakugei, Jingei, Raigei, Chogei. The lead boat is used as a test submarine"
+    },
+    {
+     "class": "Soryu",
+     "boats": 12,
+     "propulsion": "diesel-electric, most of them with AIP",
+     "role": "attack"
+    },
+    {
+     "class": "Oyashio",
+     "boats": 6,
+     "propulsion": "diesel-electric",
+     "role": "attack"
+    },
+    {
+     "class": "Oyashio (training)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "training",
+     "names": "Makishio, Isoshio"
+    }
+   ],
+   "submarines_quote": "第１潜水隊 じんりゅう しょうりゅう はくげい らいげい 第３潜水隊 けんりゅう おうりゅう くろしお もちしお 第５潜水隊 そうりゅう うんりゅう はくりゅう せきりゅう [...] 第２潜水隊 うずしお(退役) なるしお たかしお 第４潜水隊 とうりゅう じんげい やえしお せとしお 第６潜水隊 ずいりゅう こくりゅう せいりゅう [...] 第１１潜水隊 （呉） まきしお いそしお たいげい",
+   "submarines_method": "Japan's defense ministry counts 22 submarines. The navy's unit lists add two training boats and one test boat.",
+   "submarine_changes": [
+    {
+     "date": "2025-12-19",
+     "event": "Uzushio (Oyashio class) retired, the third boat of its class to go",
+     "source": "GBP; Norimono News, quoting the Yokosuka District Headquarters, gives December 2025 (https://trafficnews.jp/post/621579)",
+     "url": "https://gbp.com.sg/stories/jmsdf-decommissions-third-oyashio-class-submarine/"
+    },
+    {
+     "date": "2026-03-10",
+     "event": "Chogei (Taigei class) delivered and commissioned",
+     "source": "Maritime Self-Defense Force release",
+     "url": "https://www.mod.go.jp/msdf/release/202603/20260303.pdf"
+    }
+   ],
+   "submarines_second_source": "Defense of Japan 2026 (white paper), Reference 8, Ministry of Defense",
+   "submarines_second_source_url": "https://www.mod.go.jp/j/press/wp/wp2026/pdf/R08shiryo.pdf",
+   "ships": [
+    {
+     "name": "Hyuga",
+     "hull": "DDH-181",
+     "type": "helicopter destroyer",
+     "counts_as": "flattop",
+     "commissioned": "2009",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Takahashi Kosuke, Yahoo! News Japan",
+     "url": "https://news.yahoo.co.jp/expert/articles/4ec9c1e647b59d7564c3d137ef07db71016ca875"
+    },
+    {
+     "name": "Ise",
+     "type": "helicopter destroyer",
+     "counts_as": "flattop",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Norimono News quoting the Maritime Staff Office",
+     "url": "https://trafficnews.jp/post/647853/2"
+    },
+    {
+     "name": "Izumo",
+     "hull": "DDH-183",
+     "type": "helicopter destroyer",
+     "counts_as": "flattop",
+     "commissioned": "2015",
+     "propulsion": "conventional",
+     "status": "in refit for F-35B (to end in fiscal 2027)",
+     "source": "Norimono News",
+     "url": "https://trafficnews.jp/post/657979/2"
+    },
+    {
+     "name": "Kaga",
+     "hull": "DDH-184",
+     "type": "helicopter destroyer",
+     "counts_as": "flattop",
+     "propulsion": "conventional",
+     "status": "in commission; F-35B conversion under way",
+     "source": "Takahashi Kosuke, Yahoo! News Japan",
+     "url": "https://news.yahoo.co.jp/expert/articles/4ec9c1e647b59d7564c3d137ef07db71016ca875"
+    }
+   ],
+   "carriers_quote": "横須賀の第1水上戦群が『いずも』、呉の第2水上戦群が『かが』、舞鶴の第3水上戦群が『ひゅうが』、そして佐世保の水陸両用戦機雷戦群が『いせ』となります",
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "South Korea",
+   "iso2": "KR",
+   "submarines": 20,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_report",
+   "submarines_as_of": "February 17, 2026",
+   "submarines_second_check": "not_verified",
+   "submarines_source": "News1 report carried by Daum",
+   "submarines_source_url": "https://v.daum.net/v/20260217060233711",
+   "aircraft_carriers": 0,
+   "flat_tops": 2,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "February 13, 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Report on the Dokdo upgrade, Newspim",
+   "carriers_source_url": "https://www.newspim.com/news/view/20260213000007",
+   "submarine_classes": [
+    {
+     "class": "Jang Bogo (Type 209)",
+     "boats": 8,
+     "propulsion": "diesel-electric",
+     "role": "attack"
+    },
+    {
+     "class": "Son Won-il (Type 214)",
+     "boats": 9,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack"
+    },
+    {
+     "class": "Dosan Ahn Changho (KSS-III Batch I)",
+     "boats": 3,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "conventional boats with vertical launch tubes for ballistic missiles"
+    }
+   ],
+   "submarines_quote": "올해 기준 한국 해군이 운용 중인 잠수함은 총 20척으로 전해진다. 도입 시기 및 무장 운용 능력 등에 따라 △장보고급(8척) △손원일급(9척) △도산 안창호급(3척) △장영실급(예정)으로 나뉜다.",
+   "submarines_method": "The total comes from a press report that names no official. The navy publishes no exact figure.",
+   "submarine_changes": [
+    {
+     "date": "2025-12-31",
+     "event": "Jang Bogo (SS-061) retired; ceremony on December 29",
+     "source": "Herald Business, quoting the navy",
+     "url": "https://biz.heraldcorp.com/article/10645023"
+    },
+    {
+     "date": "2026-11-03",
+     "event": "Seo Hui (SS-088) launched; delivery planned for 2028, so it is not counted",
+     "source": "Financial News",
+     "url": "https://www.fnnews.com/news/202611030824370530"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": [
+    {
+     "name": "ROKS Dokdo",
+     "hull": "LPH-6111",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2007",
+     "propulsion": "conventional",
+     "status": "in refit since July 2025, return to the navy due in 2027",
+     "source": "THE FACT (year); Newspim (status)",
+     "url": "https://www.newspim.com/news/view/20260213000007"
+    },
+    {
+     "name": "ROKS Marado",
+     "hull": "LPH-6112",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2021",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Segye Ilbo (year); Newspim (status)",
+     "url": "https://www.newspim.com/news/view/20260213000007"
+    }
+   ],
+   "carriers_quote": "마라도함(LPH-6112)은 현재 정상 운용 중으로 [...] HJ중공업에서 개조 중인 독도함은 [...] 2025년 7월부터 본격 공사에 들어가 내년 중 해군에 재인도될 예정이다",
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "India",
+   "iso2": "IN",
+   "submarines": 19,
+   "nuclear_submarines": 3,
+   "ballistic_missile_submarines": 3,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "navy_list",
+   "submarines_as_of": "December 14, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Submarines Active, Indian Navy",
+   "submarines_source_url": "https://indiannavy.gov.in/content/submarines-active",
+   "aircraft_carriers": 2,
+   "flat_tops": 2,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "December 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Report on the Navy chief's press conference, Times of Oman",
+   "carriers_source_url": "https://timesofoman.com/article/179921-india-navy-retains-requirement-for-third-aircraft-carrier-ready-to-counter-maritime-threats",
+   "submarine_classes": [
+    {
+     "class": "Arihant",
+     "boats": 3,
+     "propulsion": "nuclear",
+     "role": "ballistic missile",
+     "names": "Arihant, Arighaat, Aridhaman"
+    },
+    {
+     "class": "Kalvari (Scorpene)",
+     "boats": 6,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Kalvari, Khanderi, Karanj, Vela, Vagir, Vaghsheer"
+    },
+    {
+     "class": "Shishumar (Type 209)",
+     "boats": 4,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Shishumar, Shankush, Shalki, Shankul"
+    },
+    {
+     "class": "Sindhughosh (Kilo)",
+     "boats": 6,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Sindhuraj, Sindhuratna, Sindhukesari, Sindhukirti, Sindhuvijay, Sindhurashtra (spelled Sindhushastra on the navy page)"
+    }
+   ],
+   "submarines_quote": "INS Kalvari (S21) INS Khanderi (S22) INS Karanj (S23) INS Vela (S24) INS Vagir (S25) INS Vaghsheer (S26) INS Shishumar (S44) INS Shankush (S45) INS Shalki (S46) INS Shankul (S47) INS Sindhughosh (S55) INS Sindhuraj (S57) INS Sindhuratna (S59) INS SindhuKesari (S60) INS Sindhukirti (S61) INS Sindhuvijay (S62) INS Sindhushastra (S65)",
+   "submarines_method": null,
+   "submarine_changes": [
+    {
+     "date": "2025-12-19",
+     "event": "INS Sindhughosh decommissioned",
+     "source": "Business Standard, quoting the Western Naval Command",
+     "url": "https://www.business-standard.com/external-affairs-defence-security/news/ins-sindhughosh-decommissioned-after-4-decades-of-service-indian-navy-125122000709_1.html"
+    },
+    {
+     "date": "2026-04-03",
+     "event": "INS Aridhaman commissioned, the third SSBN",
+     "source": "Deccan Herald",
+     "url": "https://www.deccanherald.com/india/indian-navy-commissions-3rd-nuclear-submarine-ins-aridhaman-boosting-deterrence-3955517"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": [
+    {
+     "name": "INS Vikramaditya",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2013",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "RIA Novosti, on GlobalSecurity.org",
+     "url": "https://www.globalsecurity.org/wmd/library/news/india/2013/india-131116-rianovosti01.htm"
+    },
+    {
+     "name": "INS Vikrant",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2022",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Press Information Bureau, Government of India",
+     "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/oct/doc20251024675201.pdf"
+    }
+   ],
+   "carriers_quote": "The Navy currently operates two aircraft carriers, INS Vikramaditya and the indigenously built INS Vikrant, which was commissioned in September 2022.",
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Turkey",
+   "iso2": "TR",
+   "submarines": 14,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_quoting_official",
+   "submarines_as_of": "December 14, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Statement by the Commander of the Turkish Naval Forces, Admiral Ercument Tatlioglu, reported by Yeni Sakarya",
+   "submarines_source_url": "https://www.yenisakarya.com/mavi-balina-2026-tatbikatinda-govde-gosterisi-turkiyenin-denizalti-gucu-sergilendi",
+   "aircraft_carriers": 0,
+   "flat_tops": 1,
+   "carriers_under_construction": 1,
+   "carriers_as_of": "August 25, 2026",
+   "carriers_second_check": "not_verified",
+   "carriers_source": "Report quoting Admiral Ercüment Tatlıoğlu, commander of the navy, Savunma Hattı",
+   "carriers_source_url": "https://savunmahatti.com/turkiyenin-milli-ucak-gemisi-icin-tarih-verildi-52-kizilelma-ile-denizlere-acilacak/",
+   "submarine_classes": [
+    {
+     "class": "Ay (Type 209/1200)",
+     "boats": 4,
+     "propulsion": "diesel-electric",
+     "role": "attack"
+    },
+    {
+     "class": "Preveze (Type 209/1400)",
+     "boats": 4,
+     "propulsion": "diesel-electric",
+     "role": "attack"
+    },
+    {
+     "class": "Gur (Type 209/1400 Mod)",
+     "boats": 4,
+     "propulsion": "diesel-electric",
+     "role": "attack"
+    },
+    {
+     "class": "Reis (Type 214TN)",
+     "boats": 2,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "Pirireis, Hizirreis"
+    }
+   ],
+   "submarines_quote": "Türkiye'nin halen ikisi eğitim denizaltısı olmak üzere toplam 14 denizaltıya sahip olduğunu belirten Tatlıoğlu, Reis sınıfı denizaltıların hizmete alınma sürecinin devam ettiğini söyledi.",
+   "submarines_method": "A 15th boat, Muratreis, was accepted on December 3, 2026 and awaits commissioning.",
+   "submarine_changes": [
+    {
+     "date": "2024-08",
+     "event": "Pirireis commissioned",
+     "source": "Baird Maritime",
+     "url": "https://www.bairdmaritime.com/security/naval/naval-submersibles/muratreis-reis-class-provisional-acceptance"
+    },
+    {
+     "date": "2025-12",
+     "event": "Hizirreis commissioned",
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2025/12/turkish-navy-receives-new-submarine-landing-ship-and-usv-during-major-ceremony/"
+    },
+    {
+     "date": "2026-12-03",
+     "event": "Muratreis provisionally accepted; not yet formally commissioned",
+     "source": "Baird Maritime, quoting the defence ministry spokesperson",
+     "url": "https://www.bairdmaritime.com/security/naval/naval-submersibles/muratreis-reis-class-provisional-acceptance"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": [
+    {
+     "name": "TCG Anadolu",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2023",
+     "propulsion": "conventional",
+     "status": "in commission (at sea November 2026)",
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2023/04/turkish-navy-welcomes-its-new-flagship-tcg-anadolu/"
+    },
+    {
+     "name": "MUGEM",
+     "type": "aircraft carrier",
+     "counts_as": "building",
+     "propulsion": "conventional",
+     "status": "under construction (steel cut January 2, 2025; first hull block shown by June 2026; no keel-laying report found)",
+     "source": "Naval News; Turkish Directorate of Communications",
+     "url": "https://www.iletisim.gov.tr/turkce/dis_basinda_turkiye/detay/turkiye-yerli-ucak-gemisinin-ilk-govde-blogunu-tanitti-2032de-hizmete-girmesi-planlaniyor-guan-cha-zhe"
+    }
+   ],
+   "carriers_quote": "Deniz Kuvvetleri Komutanı Oramiral Ercüment Tatlıoğlu, yapımı devam eden geminin 27 Eylül 2027’de denizle buluşacağını bildirdi.",
+   "carriers_note": "The carrier under construction is MUGEM. Steel was cut in January 2025; no keel-laying has been reported.",
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "United Kingdom",
+   "iso2": "GB",
+   "submarines": 10,
+   "nuclear_submarines": 10,
+   "ballistic_missile_submarines": 4,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "official_statement",
+   "submarines_as_of": "December 14, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Defence Nuclear Enterprise 2026 Annual Update to Parliament, UK Ministry of Defence",
+   "submarines_source_url": "https://www.gov.uk/government/publications/defence-nuclear-enterprise-2026-annual-update-to-parliament/defence-nuclear-enterprise-2026-annual-update-to-parliament",
+   "aircraft_carriers": 2,
+   "flat_tops": 2,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "April 1, 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "UK armed forces equipment and formations 2026, data tables (spreadsheet), Ministry of Defence",
+   "carriers_source_url": "https://assets.publishing.service.gov.uk/media/6a7afefb423b0bdba0290eb1/UK_armed_forces_equipment_and_formations_2026.xlsx",
+   "submarine_classes": [
+    {
+     "class": "Vanguard",
+     "boats": 4,
+     "propulsion": "nuclear",
+     "role": "ballistic missile"
+    },
+    {
+     "class": "Astute",
+     "boats": 6,
+     "propulsion": "nuclear",
+     "role": "attack",
+     "names": "Astute, Ambush, Artful, Audacious, Anson, Agamemnon"
+    }
+   ],
+   "submarines_quote": "The UK's submarine fleet is comprised of the four Vanguard Class submarines, and five in-service Astute Class attack submarines. [...] In September 2025, the sixth Astute Class submarine, HMS Agamemnon, was commissioned at Barrow",
+   "submarines_method": "The government counts nine in service; the tenth, HMS Agamemnon, is commissioned but still on sea trials.",
+   "submarine_changes": [
+    {
+     "date": "2025-09-22",
+     "event": "HMS Agamemnon commissioned",
+     "source": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/defence-nuclear-enterprise-2026-annual-update-to-parliament/defence-nuclear-enterprise-2026-annual-update-to-parliament"
+    },
+    {
+     "date": "2026-09",
+     "event": "HMS Agamemnon left Barrow for sea trials",
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/hms-agamemnon-departs-barrow-sea-trials/"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": [
+    {
+     "name": "HMS Queen Elizabeth",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2017",
+     "propulsion": "conventional",
+     "status": "in commission (back in Portsmouth December 11, 2026)",
+     "source": "Ministry of Defence, GOV.UK",
+     "url": "https://www.gov.uk/government/news/queen-welcomes-royal-navys-largest-ever-ship-into-the-fleet"
+    },
+    {
+     "name": "HMS Prince of Wales",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2019",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2019/12/royal-navy-commissions-its-2nd-aircraft-carrier-hms-prince-of-wales/"
+    }
+   ],
+   "carriers_quote": "Aircraft Carriers | 2",
+   "carriers_note": null,
+   "carriers_second_source": "UK armed forces equipment and formations 2026, Ministry of Defence",
+   "carriers_second_source_url": "https://www.gov.uk/government/statistics/uk-armed-forces-equipment-and-formations-2026"
+  },
+  {
+   "country": "France",
+   "iso2": "FR",
+   "submarines": 9,
+   "nuclear_submarines": 9,
+   "ballistic_missile_submarines": 4,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_report",
+   "submarines_as_of": "December 14, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Zone Militaire (opex360), report on the entry into service of the attack submarine De Grasse, November 21, 2026",
+   "submarines_source_url": "https://www.opex360.com/2026/11/21/le-sous-marin-nucleaire-dattaque-de-grasse-a-ete-officiellement-admis-au-service-actif/",
+   "aircraft_carriers": 1,
+   "flat_tops": 4,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "March 6, 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Porte-hélicoptères amphibie (PHA), Ministère des Armées (archived copy)",
+   "carriers_source_url": "https://web.archive.org/web/20261002015455/https://www.defense.gouv.fr/marine/forces-surface/porte-helicopteres-amphibie",
+   "submarine_classes": [
+    {
+     "class": "Le Triomphant",
+     "boats": 4,
+     "propulsion": "nuclear",
+     "role": "ballistic missile",
+     "names": "Le Triomphant, Le Temeraire, Le Vigilant, Le Terrible"
+    },
+    {
+     "class": "Suffren (Barracuda)",
+     "boats": 4,
+     "propulsion": "nuclear",
+     "role": "attack",
+     "names": "Suffren, Duguay-Trouin, Tourville, De Grasse"
+    },
+    {
+     "class": "Rubis",
+     "boats": 1,
+     "propulsion": "nuclear",
+     "role": "attack",
+     "names": "Amethyste"
+    }
+   ],
+   "submarines_quote": "l'escadrille des sous-marins nucléaires d'attaque, qui compte actuellement trois Suffren et deux Rubis, passera d'ici la fin de cette année à quatre Suffren et un Rubis",
+   "submarines_method": "The count falls back to eight when Amethyste, the last Rubis-class boat, retires, planned for 2027.",
+   "submarine_changes": [
+    {
+     "date": "2026-05-20",
+     "event": "Perle left Toulon for dismantling in Cherbourg. Another source gives May 29 for the departure and June 23 for the last lowering of the colours",
+     "source": "Armees.com",
+     "url": "https://armees.com/sous-marin-perle-33-ans/"
+    },
+    {
+     "date": "2026-11-20",
+     "event": "De Grasse admitted to active service",
+     "source": "Naval News, quoting the Chief of the Navy",
+     "url": "https://www.navalnews.com/?p=93912"
+    }
+   ],
+   "submarines_second_source": "Mer et Marine (attack boats only)",
+   "submarines_second_source_url": "https://www.meretmarine.com/fr/defense/le-sna-perle-sera-retire-du-service-des-cet-ete",
+   "ships": [
+    {
+     "name": "Charles de Gaulle",
+     "hull": "R91",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2001",
+     "propulsion": "nuclear",
+     "status": "in commission",
+     "source": "Written question no. 63108, Assemblée nationale",
+     "url": "https://questions.assemblee-nationale.fr/dyn/11/questions/QANR5L11QE63108.pdf"
+    },
+    {
+     "name": "Mistral",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2006",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "EDR Magazine (year); Naval News (status)",
+     "url": "https://www.edrmagazine.eu/dcns-delivers-the-second-mistral-class-helicopter-carrier-to-the-egyptian-navy-the-lhd-anwar-el-sadat"
+    },
+    {
+     "name": "Tonnerre",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2007",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "EDR Magazine (year); Naval News (status)",
+     "url": "https://www.edrmagazine.eu/dcns-delivers-the-second-mistral-class-helicopter-carrier-to-the-egyptian-navy-the-lhd-anwar-el-sadat"
+    },
+    {
+     "name": "Dixmude",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2012",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "EDR Magazine (year); Naval News (status)",
+     "url": "https://www.edrmagazine.eu/dcns-delivers-the-second-mistral-class-helicopter-carrier-to-the-egyptian-navy-the-lhd-anwar-el-sadat"
+    }
+   ],
+   "carriers_quote": "le groupe amphibie est constitué autour d’un des trois porte-hélicoptères amphibies (the amphibious group is built around one of the three amphibious helicopter carriers)",
+   "carriers_note": null,
+   "carriers_second_source": "France deploys additional LHD and frigate to East Mediterranean, Naval News",
+   "carriers_second_source_url": "https://www.navalnews.com/naval-news/2026/03/france-deploys-additional-lhd-and-frigate-to-east-mediterranean/"
+  },
+  {
+   "country": "Egypt",
+   "iso2": "EG",
+   "submarines": 8,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": 4,
+   "submarines_range_high": 8,
+   "submarines_basis": "orbis_estimate",
+   "submarines_as_of": "August 2021",
+   "submarines_second_check": "not_verified",
+   "submarines_source": "Defense News",
+   "submarines_source_url": "https://www.defensenews.com/?p=42201",
+   "aircraft_carriers": 0,
+   "flat_tops": 2,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "December 2025",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Press release on in-service support, Naval Group (the builder)",
+   "carriers_source_url": "https://naval-group.com/en/presse/naval-group-and-egyptian-navy-are-extending-their-collaboration-service-support-fleet",
+   "submarine_classes": [
+    {
+     "class": "Type 209/1400mod",
+     "boats": 4,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "S41, S42, S43, S44"
+    },
+    {
+     "class": "Romeo (Type 033)",
+     "boats": 4,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "hull 849 is the only one seen in the sources read"
+    }
+   ],
+   "submarines_quote": "The four diesel-electric submarines received between December 2016 and August 2021 are the result of a 2011 contract between the Egyptian Navy and German company ThyssenKrupp for two subs, and an additional two added in 2015. [...] Other than the S-44 boats, Cairo has only four outdated Chinese Type 033 Romeo-class submarines.",
+   "submarines_method": "Four Type 209 boats, whose delivery the Egyptian Navy announced, plus four Romeo-class boats of a 1950s design that the press still lists. Egypt has not said whether the Romeos still serve; the low end leaves them out. Four of the eight are Romeo-class boats of a 1950s design; Egypt has not said whether all of them still sail.",
+   "submarine_changes": [
+    {
+     "date": "2021-08-02",
+     "event": "S44, the fourth Type 209, arrived in Alexandria",
+     "source": "Defense News, quoting the Egyptian Navy",
+     "url": "https://www.defensenews.com/?p=42201"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": [
+    {
+     "name": "Gamal Abdel Nasser",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2016",
+     "propulsion": "conventional",
+     "status": "in commission (at sea November 2026)",
+     "source": "Defence Turkey",
+     "url": "https://defenceturkey.com/news/sea-of-friendship-2026-the-shifting-balance-in-the-eastern-mediterranean"
+    },
+    {
+     "name": "Anwar El Sadat",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2016",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "EDR Magazine",
+     "url": "https://www.edrmagazine.eu/dcns-delivers-the-second-mistral-class-helicopter-carrier-to-the-egyptian-navy-the-lhd-anwar-el-sadat"
+    }
+   ],
+   "carriers_quote": "the two Egyptian Landing Helicopter Docks (E-LHD) Gamal Abdel Nasser and Anwar El Sadat",
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Italy",
+   "iso2": "IT",
+   "submarines": 8,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "official_statement",
+   "submarines_as_of": "April 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Linee d'indirizzo del Capo di Stato Maggiore della Marina 2026-2027, document filed with the Defence Committee of the Chamber of Deputies, page 10",
+   "submarines_source_url": "https://documenti.camera.it/leg19/documentiAcquisiti/COM04/Audizioni/leg19.com04.Audizioni.Altro.PUBBLICO.ideGes.87728.23-04-2026-11-09-19.330.PDF",
+   "aircraft_carriers": 1,
+   "flat_tops": 2,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "July 21, 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Unità d'Assalto Anfibio Multiruolo, Marina Militare (archived copy)",
+   "carriers_source_url": "https://web.archive.org/web/20260721163109/https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-operativo/mezzi/forze-navali/Pagine/Unita-Anfibia-Multiruolo.aspx",
+   "submarine_classes": [
+    {
+     "class": "Todaro (U212A)",
+     "boats": 4,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "Salvatore Todaro, Scire, Pietro Venuti, Romeo Romei"
+    },
+    {
+     "class": "Sauro, third series",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Pelosi, Prini"
+    },
+    {
+     "class": "Sauro, fourth series",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Longobardo, Gazzana"
+    }
+   ],
+   "submarines_quote": "UNITÀ / INVENTARIO: Sottomarini 8 (+2)",
+   "submarines_method": null,
+   "submarine_changes": null,
+   "submarines_second_source": "Report of a visit to the Submarine Flotilla Command in Taranto, ilCirotano, October 8, 2026 (press)",
+   "submarines_second_source_url": "https://ilcirotano.it/2026/10/08/la-n-i-o-c-di-crotone-visita-la-flottiglia-sommergibili-della-marina-militare-a-taranto-delegazione-guidata-dal-cav-giuseppe-crea/",
+   "ships": [
+    {
+     "name": "Cavour",
+     "hull": "CVH 550",
+     "type": "aircraft carrier",
+     "counts_as": "carrier",
+     "commissioned": "2009",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Marina Militare ship page (archived)",
+     "url": "https://web.archive.org/web/20241008134008/https://www.marina.difesa.it/noi-siamo-la-marina/pilastro-operativo/mezzi/forze-navali/Pagine/Cavour.aspx"
+    },
+    {
+     "name": "Trieste",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2024",
+     "propulsion": "conventional",
+     "status": "in commission (delivered December 7, 2024; battle flag October 2025)",
+     "source": "The Aviationist",
+     "url": "https://theaviationist.com/2025/10/26/trieste-battle-flag/"
+    }
+   ],
+   "carriers_quote": "Nave TRIESTE è la nave ammiraglia dell'Amphibious Task Group (ATG) che insieme al Carrier Strike Group (CGS avente per ammiraglia Nave Cavour) compone l'Expeditionary Task Force (ETF), la parte operativa della squadra navale italiana.",
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Greece",
+   "iso2": "GR",
+   "submarines": 8,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "navy_list",
+   "submarines_as_of": "December 14, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Hellenic Submarines Command, Hellenic Navy",
+   "submarines_source_url": "https://hellenicnavy.gr/en/?p=10007",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Papanikolis (Type 214)",
+     "boats": 4,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack"
+    },
+    {
+     "class": "Poseidon (Type 209/1200)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Amfitriti, Pontos"
+    },
+    {
+     "class": "Poseidon, modernized (Type 209)",
+     "boats": 1,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "Okeanos"
+    },
+    {
+     "class": "Glavkos (Type 209/1100)",
+     "boats": 1,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Nireus"
+    }
+   ],
+   "submarines_quote": "Nowadays, the Hellenic Submarine Command consists of 1 “209/1100” type submarine (‘GLAVKOS’ class), 3 “209/1200” type (“POSEIDON” class), 4 “214/1700” type (“PAPANIKOLIS” class) submarines and 1 modernized “POSEIDON” class submarine (OKEANOS).",
+   "submarines_method": null,
+   "submarine_changes": [
+    {
+     "date": "2025",
+     "event": "Triton decommissioned in the spring",
+     "source": "Hellenic Navy",
+     "url": "https://hellenicnavy.gr/en/?p=10007"
+    },
+    {
+     "date": "2026-02-26",
+     "event": "Poseidon (S-116) decommissioned at Salamis",
+     "source": "Amyna News",
+     "url": "https://amyna.news/stratiotika-nea/polemiko-naftiko-parolismos-ypovryxio-poseidon-s116/"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Australia",
+   "iso2": "AU",
+   "submarines": 6,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "official_statement",
+   "submarines_as_of": "May 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Australian National Audit Office, Auditor-General Report 2025-26 No. 33, Defence's Collins Class Submarines Life of Type Extension",
+   "submarines_source_url": "https://web.archive.org/web/20261208165502/https://www.anao.gov.au/work/performance-audit/defences-collins-class-submarines-life-of-type-extension-planning-and-implementation",
+   "aircraft_carriers": 0,
+   "flat_tops": 2,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "June 2025",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Auditor-General Report No. 50 2024-25, Australian National Audit Office",
+   "carriers_source_url": "https://www.anao.gov.au/sites/default/files/2025-06/Auditor-General_Report_2024-25_50.pdf",
+   "submarine_classes": [
+    {
+     "class": "Collins",
+     "boats": 6,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "HMAS Collins, Farncomb, Waller, Dechaineux, Sheean, Rankin"
+    }
+   ],
+   "submarines_quote": "The Royal Australian Navy (Navy) operates a fleet of six Collins class submarines.",
+   "submarines_method": null,
+   "submarine_changes": [
+    {
+     "date": "2026-05-19",
+     "event": "Government announced that HMAS Farncomb would start its life of type extension at the end of May, the first of six boats. The boat is in refit, not retired.",
+     "source": "Australian Department of Defence ministers, media release",
+     "url": "https://web.archive.org/web/20260612170822/https://www.minister.defence.gov.au/media-releases/2026-05-19/albanese-government-commence-collins-class-life-type-extension"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": [
+    {
+     "name": "HMAS Canberra",
+     "hull": "L02",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2014",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Auditor-General Report No. 50 2024-25",
+     "url": "https://www.anao.gov.au/sites/default/files/2025-06/Auditor-General_Report_2024-25_50.pdf"
+    },
+    {
+     "name": "HMAS Adelaide",
+     "hull": "L01",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2015",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Auditor-General Report No. 50 2024-25",
+     "url": "https://www.anao.gov.au/sites/default/files/2025-06/Auditor-General_Report_2024-25_50.pdf"
+    }
+   ],
+   "carriers_quote": "The Royal Australian Navy (Navy) amphibious warfare fleet includes two Canberra class amphibious assault ships, also known as landing helicopter docks (LHDs). These are HMAS Canberra, commissioned in November 2014, and HMAS Adelaide, commissioned in December 2015.",
+   "carriers_note": null,
+   "carriers_second_source": "Auditor-General Report No. 50 2024-25, Australian National Audit Office (archived copy)",
+   "carriers_second_source_url": "https://web.archive.org/web/20250913003301/https://www.anao.gov.au/sites/default/files/2025-06/Auditor-General_Report_2024-25_50.pdf"
+  },
+  {
+   "country": "Algeria",
+   "iso2": "DZ",
+   "submarines": 6,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_report",
+   "submarines_as_of": "September 7, 2026",
+   "submarines_second_check": "not_verified",
+   "submarines_source": "Radar Africa, \"Algeria showcases Kilo-class submarines in Mediterranean missile drill\"",
+   "submarines_source_url": "https://radarafrica.com/africa/algeria-kilo-class-submarines-cruise-missile/",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Project 636 (Improved Kilo)",
+     "boats": 4,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Ouarsenis (031), Hoggar (032), and the two boats that entered service in 2010 (names not read in an allowed document)"
+    },
+    {
+     "class": "Project 877EKM (Kilo)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "names not read in an allowed document; commissioned 1987 and 1988"
+    }
+   ],
+   "submarines_quote": "Algeria operates six Russian-built Kilo-class submarines. It acquired its first two in the late 1980s, two Improved Kilo submarines in 2010 and another two in 2018.",
+   "submarines_method": "The total rests on press reports; Algeria publishes no fleet list.",
+   "submarine_changes": [
+    {
+     "date": "2019-01-09",
+     "event": "Ouarsenis (031) and Hoggar (032) commissioned at Mers el Kebir, bringing the total to six",
+     "source": "Naval Today, January 10, 2019",
+     "url": "https://web.archive.org/web/20260727124840/https://www.navaltoday.com/2019/01/10/algerian-navy-commissions-additional-two-kilo-class-submarines"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Germany",
+   "iso2": "DE",
+   "submarines": 6,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "navy_list",
+   "submarines_as_of": "December 14, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Bundeswehr, 1. Ubootgeschwader (1st Submarine Squadron) page",
+   "submarines_source_url": "https://www.bundeswehr.de/de/organisation/marine/struktur/einsatzflottille-1/1-ubootgeschwader",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Type 212A",
+     "boats": 6,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "U 31 (S 181), U 32 (S 182), U 33 (S 183), U 34 (S 184), U 35 (S 185), U 36 (S 186)"
+    }
+   ],
+   "submarines_quote": "Das 1. Ubootgeschwader in Eckernförde besteht aus den sechs U-Booten der Klasse 212A, einem Tender der Elbe-Klasse und den Flottendienstbooten der Oste-Klasse.",
+   "submarines_method": null,
+   "submarine_changes": null,
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Israel",
+   "iso2": "IL",
+   "submarines": 6,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_quoting_official",
+   "submarines_as_of": "September 27, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Ynet, reports of September 24 and 27, 2026 on the arrival of INS Drakon (the first cites a joint statement by the IDF and the Defense Ministry)",
+   "submarines_source_url": "https://www.ynetnews.com/article/r1mogal5mg",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Dolphin",
+     "boats": 3,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "INS Dolphin, INS Leviathan, INS Tekumah"
+    },
+    {
+     "class": "Dolphin II (Dolphin AIP)",
+     "boats": 3,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "INS Tanin, INS Rahav, INS Drakon"
+    }
+   ],
+   "submarines_quote": "With Israel’s sixth submarine now docked at Haifa Naval Base and formally joining Shayetet 7, the Israeli Navy’s submarine flotilla, ynet was given a rare look inside one of the military’s newest and most secretive weapons platforms: INS Drakon.",
+   "submarines_method": "The sixth boat, INS Drakon, reached Israel on September 24, 2026 and was still being fitted with Israeli systems at that time.",
+   "submarine_changes": [
+    {
+     "date": "2026-09-01",
+     "event": "TKMS announced the delivery of INS Drakon to the Israeli Navy",
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/tkms-delivers-ins-drakon-to-israel-final-dolphin-class-submarine-features-new-missile-capability/"
+    },
+    {
+     "date": "2026-09-24",
+     "event": "INS Drakon arrived at Haifa; welcome ceremony with the president and the navy",
+     "source": "Ynet",
+     "url": "https://www.ynetnews.com/article/rja9xam9fg"
+    }
+   ],
+   "submarines_second_source": "Israel Ministry of Defense, press release of November 12, 2024 (use together with the Ynet article on the arrival)",
+   "submarines_second_source_url": "https://mod.gov.il/en/press-releases/press-room/amid-the-ongoing-war-the-idf-reveals-its-sixth-submarine-ins-drakon-which-will-serve-as-a-strategic-combat-asset-across-the-various-operational-arenas",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Norway",
+   "iso2": "NO",
+   "submarines": 6,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "official_statement",
+   "submarines_as_of": "October 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Norwegian Ministry of Defence, Prop. 1 S (2026-2027), Table 6.1, future force structure, page 145",
+   "submarines_source_url": "https://web.archive.org/web/20261025151844id_/https://www.regjeringen.no/contentassets/7bae73dc874a447987882870c551abcf/no/pdfs/prp202620270001_fddddpdfs.pdf",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Ula",
+     "boats": 6,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "KNM Ula, Utsira, Utstein, Utvær, Uthaug, Uredd"
+    }
+   ],
+   "submarines_quote": "Ubåttjenesten med seks Ula-klasse ubåter, erstattes av seks nye ubåter",
+   "submarines_method": null,
+   "submarine_changes": null,
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Pakistan",
+   "iso2": "PK",
+   "submarines": 6,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_report",
+   "submarines_as_of": "April 30, 2026",
+   "submarines_second_check": "not_verified",
+   "submarines_source": "Naval News, \"Pakistan Navy Commissions First Hangor-class Submarine in China\"",
+   "submarines_source_url": "https://www.navalnews.com/naval-news/2026/04/pakistan-navy-commissions-first-hangor-class-submarine-in-china/",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Hangor",
+     "boats": 1,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "PNS/M Hangor"
+    },
+    {
+     "class": "Khalid (Agosta 90B)",
+     "boats": 3,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "PNS/M Khalid (S137), Saad (S138), Hamza (S139)"
+    },
+    {
+     "class": "Hashmat (Agosta 70)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "PNS/M Hashmat (S-135), Hurmat (S-136)"
+    }
+   ],
+   "submarines_quote": "Currently, PN operates three Agosta 90B air-independent propulsion (AIP) submarines and two Agosta 70 diesel-electric submarines.",
+   "submarines_method": "Pakistan commissioned the first of eight Hangor-class submarines on April 30, 2026; more are due.",
+   "submarine_changes": [
+    {
+     "date": "2026-04-30",
+     "event": "PNS/M Hangor commissioned at Sanya, China (Pakistan Navy statement quoted in the report)",
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/04/pakistan-navy-commissions-first-hangor-class-submarine-in-china/"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Peru",
+   "iso2": "PE",
+   "submarines": 6,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_report",
+   "submarines_as_of": "December 14, 2026",
+   "submarines_second_check": "not_verified",
+   "submarines_source": "Galaxia Militar, \"HD Hyundai busca su primera exportación de submarinos en un acuerdo con Perú\"",
+   "submarines_source_url": "https://galaxiamilitar.es/hd-hyundai-busca-su-primera-exportacion-de-submarinos-en-un-acuerdo-con-peru/",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Type 209/1200 (Angamos)",
+     "boats": 4,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "BAP Angamos (SS-31), Antofagasta (SS-32), Pisagua (SS-33), Chipana (SS-34)"
+    },
+    {
+     "class": "Type 209/1100 (Islay)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "BAP Islay (SS-35), Arica (SS-36)"
+    }
+   ],
+   "submarines_quote": "La flota actual de submarinos de Perú está compuesta por los submarinos BAP Islay (SS-35) y BAP Arica (SS-36), pertenecientes a la clase Tipo 209/1100, y los submarinos BAP Angamos (SS-31), BAP Antofagasta (SS-32), BAP Pisagua (SS-33) y BAP Chipana (SS-34), pertenecientes a la clase Tipo 209/1200.",
+   "submarines_method": "The total rests on press reports. The two oldest boats, Islay and Arica, were still being maintained in 2026.",
+   "submarine_changes": null,
+   "submarines_second_source": "Infodefensa, March 12, 2026 (press, specialist outlet; not an official total)",
+   "submarines_second_source_url": "https://www.infodefensa.com/texto-diario/mostrar/5805072/motores-principales-submarin0-bap-arica-armada-peru-ingresan-mantenimiento-w4",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Vietnam",
+   "iso2": "VN",
+   "submarines": 6,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_quoting_official",
+   "submarines_as_of": "June 19, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "VOV1 (Voice of Vietnam, state radio), report on 15 years of Submarine Brigade 189",
+   "submarines_source_url": "https://vov1.vov.vn/nong-nghiep-bien-dao/bien-dao-viet-nam/lu-doan-tau-ngam-189-hai-quan-15-nam-canh-giu-chu-quyen-tu-long-dai-duong-130823.vov",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Project 636 (Improved Kilo)",
+     "boats": 6,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "182 Hà Nội, 183 TP. Hồ Chí Minh, 184 Hải Phòng, 185 Khánh Hòa, 186 Đà Nẵng, 187 Bà Rịa-Vũng Tàu"
+    }
+   ],
+   "submarines_quote": "Sáu tàu ngầm lớp Kilo 636 bao gồm: Tàu ngầm 182 – Hà Nội, Tàu ngầm 183- TP.Hồ Chí Minh, Tàu ngầm 184 – Hải Phòng, Tàu ngầm 185 – Khánh Hòa, Tàu ngầm 186- Đà Nẵng và Tàu ngầm 187– Bà Rịa – Vũng Tàu.",
+   "submarines_method": null,
+   "submarine_changes": null,
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Brazil",
+   "iso2": "BR",
+   "submarines": 5,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_report",
+   "submarines_as_of": "September 30, 2026",
+   "submarines_second_check": "not_verified",
+   "submarines_source": "Portal Terra da Luz, \"Defesa: Marinha aprova teste de novo submarino brasileiro\"",
+   "submarines_source_url": "https://portalterradaluz.com.br/destaques/defesa-marinha-aprova-teste-de-novo-submarino-brasileiro/",
+   "aircraft_carriers": 0,
+   "flat_tops": 1,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "December 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Report on Operation Trindade/Dragão 2026, Força Aérea magazine",
+   "carriers_source_url": "https://forcaaerea.com.br/marinha-do-brasil-realiza-operacao-trindade-dragao-2026/",
+   "submarine_classes": [
+    {
+     "class": "Riachuelo",
+     "boats": 3,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Riachuelo (S40), Humaitá (S41), Tonelero (S42)"
+    },
+    {
+     "class": "Tikuna (derived from the Tupi class)",
+     "boats": 1,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Tikuna (S34)"
+    },
+    {
+     "class": "Tupi (Type 209)",
+     "boats": 1,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Tupi (S30)"
+    }
+   ],
+   "submarines_quote": "Atualmente, a Marinha conta com cinco submarinos incorporados à Esquadra: Tupi, Tikuna, Riachuelo, Humaitá e Tonelero.",
+   "submarines_method": "A fourth Riachuelo-class boat, Almirante Karam, is in trials and is not counted.",
+   "submarine_changes": [
+    {
+     "date": "2025-11",
+     "event": "Tonelero (S42) handed over; in operation with the navy since then",
+     "source": "Brazilian Navy, 2025 programme report, item 1.2.6",
+     "url": "https://assets.marinha.mil.br/sites/default/files/item%201.2.6-2025.pdf"
+    },
+    {
+     "date": "2025-11",
+     "event": "Almirante Karam (S43) launched and started trials; not counted",
+     "source": "Brazilian Navy, 2025 programme report, item 1.2.6",
+     "url": "https://assets.marinha.mil.br/sites/default/files/item%201.2.6-2025.pdf"
+    }
+   ],
+   "submarines_second_source": "Defesa Aérea & Naval, April 10, 2026 (press; shows Tupi and Tikuna active, does not give a total)",
+   "submarines_second_source_url": "https://web.archive.org/web/20260410192414/https://www.defesaaereanaval.com.br/naval/torpedex-submarino-tikuna-realiza-lancamento-de-torpedo-mk48",
+   "ships": [
+    {
+     "name": "Atlântico",
+     "hull": "A140",
+     "type": "helicopter carrier",
+     "counts_as": "flattop",
+     "commissioned": "2018",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Poder Naval",
+     "url": "https://www.naval.com.br/blog/2026/01/18/visitamos-o-navio-aerodromo-multiproposito-atlantico-no-porto-de-recife-pe/"
+    }
+   ],
+   "carriers_quote": "a Operação “Trindade/Dragão 2026” reuniu o Capitânia da Esquadra, Navio-Aeródromo Multipropósito (NAM) “Atlântico”",
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Indonesia",
+   "iso2": "ID",
+   "submarines": 4,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_quoting_official",
+   "submarines_as_of": "May 14, 2024",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "ANTARA (state news agency), report on remarks by the Navy Chief of Staff, Admiral Muhammad Ali",
+   "submarines_source_url": "https://jatim.antaranews.com/berita/786945/ksal-muhammad-ali-ungkap-rencana-usulkan-pembelian-kapal-selam-interim",
+   "aircraft_carriers": 0,
+   "flat_tops": 1,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "September 24, 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Report on the handover ceremony quoting the armed forces commander, Kompas",
+   "carriers_source_url": "https://nasional.kompas.com/read/2026/09/24/09103371/italia-resmi-serahkan-kapal-induk-giuseppe-garibaldi-namanya-kini-kri?page=all",
+   "submarine_classes": [
+    {
+     "class": "Nagapasa (Improved Chang Bogo, derived from Type 209)",
+     "boats": 3,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "KRI Nagapasa (403), Ardadedali (404), Alugoro (405)"
+    },
+    {
+     "class": "Cakra (Type 209/1300)",
+     "boats": 1,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "KRI Cakra (401)"
+    }
+   ],
+   "submarines_quote": "Laksamana Ali, saat ditemui pada sela-sela kegiatannya di Jakarta, Selasa, menjelaskan untuk membangun satu kapal selam baru membutuhkan waktu 5–7 tahun, sementara saat ini kapal selam yang siap tempur berjumlah empat unit.",
+   "submarines_method": null,
+   "submarine_changes": null,
+   "submarines_second_source": "RRI (Indonesian state radio), October 1, 2026",
+   "submarines_second_source_url": "https://rri.co.id/makassar/nasional/2780434/mengenal-kapal-selam-indonesia-dari-generasi-cakra-hingga-scorpene",
+   "ships": [
+    {
+     "name": "KRI Sriwijaya (ex Giuseppe Garibaldi)",
+     "hull": "100",
+     "type": "helicopter carrier",
+     "counts_as": "flattop",
+     "commissioned": "2026",
+     "propulsion": "conventional",
+     "status": "in commission since September 24, 2026; modernization by PT PAL and Fincantieri planned",
+     "source": "Kompas",
+     "url": "https://nasional.kompas.com/read/2026/09/24/09103371/italia-resmi-serahkan-kapal-induk-giuseppe-garibaldi-namanya-kini-kri?page=all"
+    }
+   ],
+   "carriers_quote": "Saya, Jenderal TNI Agus Subiyanto, Panglima TNI, dengan ini saya resmikan KRI Sriwijaya-100 masuk dalam jajaran TNI Angkatan Laut",
+   "carriers_note": "Indonesia calls KRI Sriwijaya an aircraft carrier, but it has no fixed-wing jets, so it is counted as a flat-top.",
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Canada",
+   "iso2": "CA",
+   "submarines": 4,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "official_statement",
+   "submarines_as_of": "July 6, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Prime Minister of Canada, news release on the Canadian Patrol Submarine Project",
+   "submarines_source_url": "https://www.pm.gc.ca/en/news/news-releases/2026/07/06/prime-minister-carney-announces-preferred-supplier-canadian-patrol",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Victoria",
+     "boats": 4,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "HMCS Victoria (SSK 876), Windsor (SSK 877), Corner Brook (SSK 878), Chicoutimi (SSK 879)"
+    }
+   ],
+   "submarines_quote": "Yet, our current fleet is aging, with only one of four submarines seaworthy.",
+   "submarines_method": "Canada has four submarines, but its prime minister's office said in July 2026 that only one was seaworthy.",
+   "submarine_changes": null,
+   "submarines_second_source": "Royal Canadian Navy, Victoria class page, vessels in class",
+   "submarines_second_source_url": "https://web.archive.org/web/20260908080433/https://www.canada.ca/en/navy/corporate/fleet-units/submarines/victoria-class.html",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Chile",
+   "iso2": "CL",
+   "submarines": 4,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_report",
+   "submarines_as_of": "November 11, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Meganoticias, \"Chile busca renovar dos submarinos de su flota\"",
+   "submarines_source_url": "https://www.meganoticias.cl/nacional/536110-submarinos-chile-renovacion-cuales-son-caracteristicas-armada-11-11-2026.html",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Scorpène",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "General O'Higgins (SS-23), General Carrera (SS-22)"
+    },
+    {
+     "class": "Type 209/1400L (Thomson)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Thomson (SS-20), Simpson (SS-21)"
+    }
+   ],
+   "submarines_quote": "La Armada cuenta actualmente con cuatro submarinos: los dos mencionados y otras dos unidades de la clase Scorpène, el SS-22 General Carrera y el SS-23 General O'Higgins.",
+   "submarines_method": null,
+   "submarine_changes": null,
+   "submarines_second_source": "Libro de la Defensa Nacional de Chile 2017 (Chilean Ministry of National Defence), page 249, table 'Material de la Armada'",
+   "submarines_second_source_url": "https://www.ssdefensa.cl/media/2025/01/2017-libro-de-la-defensa-nacional-de-chile.pdf",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Colombia",
+   "iso2": "CO",
+   "submarines": 4,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_report",
+   "submarines_as_of": "April 8, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Semana, \"Primicia: uno de los cuatro submarinos que tiene Colombia saldría de circulación\"",
+   "submarines_source_url": "https://www.semana.com/nacion/articulo/primicia-uno-de-los-cuatro-submarinos-que-tiene-colombia-saldria-de-circulacion/202615/",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Type 209/1200 (Pijao)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "ARC Pijao, ARC Tayrona"
+    },
+    {
+     "class": "Type 206A (Intrépido)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "ARC Intrépido, ARC Indomable"
+    }
+   ],
+   "submarines_quote": "Colombia tiene cuatro submarinos.",
+   "submarines_method": "Semana reported in April 2026 that one of the four boats could leave service within months. No retirement was found.",
+   "submarine_changes": null,
+   "submarines_second_source": "El Nuevo Siglo, April 3, 2021, citing the commander of the Colombian Navy, Admiral Gabriel Alfonso Pérez Garcés",
+   "submarines_second_source_url": "https://www.elnuevosiglo.com.co/nacion/los-submarinos-colombianos-son-unos-viejos-muy-modernos",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Singapore",
+   "iso2": "SG",
+   "submarines": 4,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "navy_list",
+   "submarines_as_of": "Fleet page last modified July 22, 2025",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Submarines (fleet page), Republic of Singapore Navy",
+   "submarines_source_url": "https://www.navy.gov.sg/our-forces/submarines/",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Archer class (ex-Swedish Vastergotland class)",
+     "boats": 2,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "RSS Archer, RSS Swordsman"
+    },
+    {
+     "class": "Invincible class (Type 218SG)",
+     "boats": 2,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "RSS Invincible, RSS Impeccable"
+    }
+   ],
+   "submarines_quote": "RSS ARCHER | RSS SWORDSMAN",
+   "submarines_method": "A third Invincible-class submarine, Illustrious, reached Singapore in April 2026 but no commissioning has been announced.",
+   "submarine_changes": [
+    {
+     "date": "2024-11-25",
+     "event": "RSS Conqueror and RSS Chieftain, the last two Challenger-class boats, decommissioned",
+     "source": "MINDEF release",
+     "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/25nov24_nr/"
+    },
+    {
+     "date": "2026-04-09",
+     "event": "Illustrious, the third Invincible-class boat, arrived in Singapore. The release calls it 'Illustrious', without the RSS prefix, and does not say it is commissioned",
+     "source": "MINDEF release, April 10, 2026",
+     "url": "https://www.mindef.gov.sg/news-and-events/latest-releases/10apr26-nr/"
+    }
+   ],
+   "submarines_second_source": "Singapore Ministry of Defence release, September 24, 2024 (for the two Invincible-class boats; keep the navy page for the two Archer boats)",
+   "submarines_second_source_url": "https://www.mindef.gov.sg/news-and-events/latest-releases/24sep24_nr/",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Sweden",
+   "iso2": "SE",
+   "submarines": 4,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_report",
+   "submarines_as_of": "November 2025",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "With Sweden, Baltic Sea now a 'lake full of NATO submarines', Breaking Defense",
+   "submarines_source_url": "https://breakingdefense.com/2025/11/with-sweden-baltic-sea-now-a-lake-full-of-nato-submarines/",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Gotland class (A19)",
+     "boats": 3,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "HMS Gotland, HMS Uppland, HMS Halland"
+    },
+    {
+     "class": "Sodermanland class (A17)",
+     "boats": 1,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "HMS Sodermanland"
+    }
+   ],
+   "submarines_quote": "Sweden’s current fleet includes three upgraded Gotland-class and one Södermanland-class submarines",
+   "submarines_method": "One of the four, HMS Sodermanland, is due to be leased to Poland; the Swedish Armed Forces plan the handover for 2028.",
+   "submarine_changes": [
+    {
+     "date": "2026-06-29",
+     "event": "Sweden and Poland signed the contract for the lease of HMS Sodermanland. The Swedish Armed Forces say the boat is planned to be leased from 2028",
+     "source": "Swedish Armed Forces, June 30, 2026",
+     "url": "https://www.forsvarsmakten.se/aktuellt/nyheter/kontrakt-med-polen-om-utbildning-samt-uthyrning-av-ubat/"
+    },
+    {
+     "date": "2026-10-12",
+     "event": "FMV and the Swedish Armed Forces signed the agreement to prepare HMS Sodermanland for the lease. This report gives a lease term of October 2026 to October 2032, with use by Poland from 2028",
+     "source": "Army Recognition",
+     "url": "https://www.armyrecognition.com/news/navy-news/2026/sweden-signs-new-agreement-to-lease-hms-soedermanland-submarine-to-poland-until-new-a26-class-arrives"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Taiwan",
+   "iso2": "TW",
+   "submarines": 4,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_quoting_official",
+   "submarines_as_of": "May 11, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Taipei Times, quoting Chen Cheng-hung, chairman of the shipbuilder CSBC Corp, Taiwan",
+   "submarines_source_url": "https://www.taipeitimes.com/News/taiwan/archives/2026/05/11/2003857122",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Chien Lung class (Hai Lung class)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Hai Lung, Hai Hu"
+    },
+    {
+     "class": "Hai Shih class (ex-US Navy boats USS Cutlass and USS Tusk)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "training",
+     "names": "Hai Shih, Hai Pao"
+    }
+   ],
+   "submarines_quote": "The navy’s 256th Submarine Squadron currently operates four submarines, including the aging Hai Shih",
+   "submarines_method": "Two of the four are 1940s US-built boats used for training; the new Hai Kun is still on sea trials and is not counted.",
+   "submarine_changes": [
+    {
+     "date": "2026-11-24",
+     "event": "Hai Kun, the first Taiwan-built submarine, left on its 26th sea trial; not yet delivered",
+     "source": "Focus Taiwan (CNA)",
+     "url": "https://focustaiwan.tw/politics/202611240015"
+    },
+    {
+     "date": "2026-12-01",
+     "event": "Defence Minister Wellington Koo told the Legislative Yuan he could not set a delivery date for Hai Kun",
+     "source": "Liberty Times",
+     "url": "https://news.ltn.com.tw/news/politics/breakingnews/5659723"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Netherlands",
+   "iso2": "NL",
+   "submarines": 3,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "official_statement",
+   "submarines_as_of": "October 16, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Defensiekrant, edition 38 of 2026, Dutch Ministry of Defence",
+   "submarines_source_url": "https://www.defensie.nl/magazines/defensiekrant/2026/editie-38/02_walrus",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Walrus class",
+     "boats": 3,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Zr.Ms. Zeeleeuw, Zr.Ms. Dolfijn, Zr.Ms. Bruinvis"
+    }
+   ],
+   "submarines_quote": "Deze zijn nodig om de overige drie operationele onderzeeboten in de gelijknamige ‘Walrusklasse’ voorlopig in stand te houden. Dit zijn Zr.Ms. Zeeleeuw, Zr.Ms. Dolfijn en Zr.Ms. Bruinvis.",
+   "submarines_method": null,
+   "submarine_changes": [
+    {
+     "date": "2026-10-12",
+     "event": "The hull of Walrus, out of service since 2023, was towed away for scrapping (no change to the count)",
+     "source": "Dutch Ministry of Defence",
+     "url": "https://www.defensie.nl/nieuws/20261012-onderzeeboot-walrus-wordt-gesloopt"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "South Africa",
+   "iso2": "ZA",
+   "submarines": 3,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "official_statement",
+   "submarines_as_of": "September 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Reply of the Minister of Defence and Military Veterans to parliamentary question NW4227 (September 8, 2026), Parliamentary Monitoring Group",
+   "submarines_source_url": "https://pmg.org.za/committee-question/40452/",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Heroine class (Type 209/1400 Mod)",
+     "boats": 3,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "SAS Manthatisi (S101), SAS Charlotte Maxeke (S102), SAS Queen Modjadji (S103)"
+    }
+   ],
+   "submarines_quote": "Armscor has entered into agreement with Babcock International Group (Ntuthuko Engineering Pty (Ltd) by placing orders on this supplier for the refit of SA Navy submarines SAS Charlotte Maxeke and SAS Queen Modjadji.",
+   "submarines_method": "Only SAS Manthatisi is active; the other two boats are in refit.",
+   "submarine_changes": [
+    {
+     "date": "2026-09-01",
+     "event": "The South African Navy confirmed that SAS Manthatisi is deployable again",
+     "source": "Army Recognition, citing the navy's statement to the Cape Argus",
+     "url": "https://www.armyrecognition.com/news/navy-news/2026/sas-manthatisi-submarine-returns-deployment-sa-navy-2023-tragedy"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Spain",
+   "iso2": "ES",
+   "submarines": 2,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "official_statement",
+   "submarines_as_of": "April 13, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Defence Staff (EMAD), Spanish Ministry of Defence",
+   "submarines_source_url": "https://emad.defensa.gob.es/en/operaciones/operaciones-en-el-exterior/34-OTAN-SEA-GUARDIAN-Mediterraneo/noticias/listado/260413-ni-nobleshield-inicio-galerna.html",
+   "aircraft_carriers": 0,
+   "flat_tops": 1,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "June 4, 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "LHD Juan Carlos I (L-61), Armada Española, Ministerio de Defensa",
+   "carriers_source_url": "https://armada.defensa.gob.es/ArmadaPortal/page/Portal/ArmadaEspannola/buquessuperficie/prefLang-en/02lhd-juan-carlos-i",
+   "submarine_classes": [
+    {
+     "class": "S-70 class (Agosta)",
+     "boats": 1,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Galerna (S-71)"
+    },
+    {
+     "class": "S-80 Plus class",
+     "boats": 1,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "Isaac Peral (S-81)"
+    }
+   ],
+   "submarines_quote": "This is the ‘Galerna’s’ first participation in this operational theatre and the second for a Spanish submarine, following the deployment of the ‘Isaac Peral’ last March.",
+   "submarines_method": "A third boat, Narciso Monturiol (S-82), was due on December 10, 2026, but its delivery was postponed.",
+   "submarine_changes": [
+    {
+     "date": "2026-12-10",
+     "event": "The planned delivery of Narciso Monturiol (S-82) was postponed with no new date. Defence Minister Robles acknowledged that the handover had not taken place and spoke of the coming weeks",
+     "source": "Autonocion, citing Infodefensa",
+     "url": "https://www.autonocion.com/robles-s-82-esta-a-punto-entrega-proximas-semanas-cambio-gobierno/"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": [
+    {
+     "name": "Juan Carlos I",
+     "hull": "L61",
+     "type": "amphibious assault ship",
+     "counts_as": "flattop",
+     "commissioned": "2010",
+     "propulsion": "conventional",
+     "status": "in commission (in port at Rota, December 12, 2026)",
+     "source": "Puerto de Alicante",
+     "url": "https://www.puertoalicante.com/noticia/el-lhd-juan-carlos-i-buque-insignia-de-la-armada-espanola-hara-escala-en-alicante/"
+    }
+   ],
+   "carriers_quote": "The multi-purpose Strategic Projection Ship ‘Juan Carlos I’ is the largest naval unit ever built in Spain. Her NATO denomination is LHD (Landing Helicopter Dock)",
+   "carriers_note": "Juan Carlos I flies Harrier jets, but the Spanish navy classes it as a strategic projection ship, not an aircraft carrier.",
+   "carriers_second_source": "Report on the navy's largest deployment of 2026, El Debate",
+   "carriers_second_source_url": "https://www.eldebate.com/espana/defensa/20260604/armada-despliega-mayor-fuerza-naval-2026-hacia-eeuu-portaaeronaves-juan-carlos-i-2500-militares_424913.html"
+  },
+  {
+   "country": "Bangladesh",
+   "iso2": "BD",
+   "submarines": 2,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_quoting_official",
+   "submarines_as_of": "March 20, 2023",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "The Financial Express (UNB), quoting Prime Minister Sheikh Hasina at the opening of the submarine base",
+   "submarines_source_url": "https://thefinancialexpress.com.bd/national/glorious-chapter-opens-with-bangladeshs-first-submarine-base-pm",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Type 035G (Ming class)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "BNS Nabajatra, BNS Joyjatra"
+    }
+   ],
+   "submarines_quote": "by adding two submarines (“BNS Navajatra” and “BNS Joyjatra”) to the naval fleet on March 12, 2017",
+   "submarines_method": null,
+   "submarine_changes": [
+    {
+     "date": "2017-03-12",
+     "event": "BNS Nabajatra and BNS Joyjatra commissioned",
+     "source": "bdnews24, with ISPR data",
+     "url": "https://bdnews24.com/bangladesh/bangladesh-adds-two-submarines-to-its-armada"
+    }
+   ],
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Ecuador",
+   "iso2": "EC",
+   "submarines": 2,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_quoting_official",
+   "submarines_as_of": "March 9, 2018 for both boats",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "El Universo, citing a statement of the Ecuadorian Navy",
+   "submarines_source_url": "https://www.eluniverso.com/guayaquil/2018/03/09/nota/6657679/relevo-mando-dos-submarinos",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Type 209/1300",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "BAE Shyri, BAE Huancavilca"
+    }
+   ],
+   "submarines_quote": "En el acto se prevé cumplir con el relevo de los comandantes de los submarinos Huancavilca y Shyri.",
+   "submarines_method": null,
+   "submarine_changes": [
+    {
+     "date": "2026-03-17",
+     "event": "Huancavilca entered dry dock at the state yard Astinave for overhaul (no change to the count)",
+     "source": "El Universo, citing Astinave EP",
+     "url": "https://www.eluniverso.com/noticias/ecuador/submarino-ecuatoriano-es-puesto-en-dique-seco-para-recuperar-su-maxima-operatividad-nota/"
+    }
+   ],
+   "submarines_second_source": "Armada del Ecuador, 'Comando de Submarinos rememora cuadragesimo quinto aniversario' (page data dated March 16, 2023)",
+   "submarines_second_source_url": "https://www.armada.mil.ec/blog/armada-en-la-historia-2/comando-de-submarinos-rememora-cuadragesimo-quinto-aniversario-553",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Malaysia",
+   "iso2": "MY",
+   "submarines": 2,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_quoting_official",
+   "submarines_as_of": "September 2, 2026",
+   "submarines_second_check": "corrected",
+   "submarines_source": "Bernama, quoting the commanding officer of KD Tun Razak",
+   "submarines_source_url": "https://www.bernama.com/tv/news.php?id=2602120",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Scorpene class (Perdana Menteri class)",
+     "boats": 2,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "KD Tunku Abdul Rahman, KD Tun Razak"
+    }
+   ],
+   "submarines_quote": "he said Malaysia currently operated two Perdana Menteri-class submarines, namely KD Tunku Abdul Rahman and KD Tun Razak",
+   "submarines_method": null,
+   "submarine_changes": null,
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Myanmar",
+   "iso2": "MM",
+   "submarines": 2,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_quoting_official",
+   "submarines_as_of": "July 6, 2022 for both boats",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Army Recognition, citing the state newspaper Global New Light of Myanmar of July 6, 2022",
+   "submarines_source_url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-defense-2022/myanmar-conducts-exercise-involving-its-two-submarines",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Kilo class (ex-Indian INS Sindhuvir)",
+     "boats": 1,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "UMS Minye Theinkhathu (71)"
+    },
+    {
+     "class": "Type 035B (Ming class, ex-Chinese)",
+     "boats": 1,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "UMS Minye Kyaw Htin (72)"
+    }
+   ],
+   "submarines_quote": "the Myanmar Armed Forces conducted an exercise involving two submarines, UMS Minye Kyaw Htin and UMS Minye Theinkhathu",
+   "submarines_method": null,
+   "submarine_changes": [
+    {
+     "date": "2021-12-24",
+     "event": "UMS Minye Kyaw Htin commissioned",
+     "source": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2021/12/myanmar-commissions-type-35b-ming-class-submarine-from-china/"
+    },
+    {
+     "date": "2025-11",
+     "event": "UMS Minye Theinkhathu took part in the exercise Marumex-2025 with Russia (no change to the count)",
+     "source": "The Maritime Executive",
+     "url": "https://maritime-executive.com/article/russia-and-myanmar-conclude-annual-joint-naval-exercise"
+    },
+    {
+     "date": "2025-12",
+     "event": "Min Aung Hlaing said at the navy's 78th anniversary that the navy possesses submarines; no number given",
+     "source": "DVB",
+     "url": "https://english.dvb.no/min-aung-hlaing-says-myanmar-navy-is-ready-for-battle-on-the-frontlines/"
+    }
+   ],
+   "submarines_second_source": "Naval News, 'Myanmar Commissions Largest Domestically Built Frigate', March 13, 2026 (press)",
+   "submarines_second_source_url": "https://www.navalnews.com/naval-news/2026/03/myanmar-commissions-largest-domestically-built-frigate/",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Portugal",
+   "iso2": "PT",
+   "submarines": 2,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "press_report",
+   "submarines_as_of": "June 2025",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Army Recognition",
+   "submarines_source_url": "https://www.armyrecognition.com/archives/archives-naval-defense/naval-news-navy-2025/portuguese-navy-eyes-new-submarines-from-south-korea-to-modernize-coastal-patrol-capabilities",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Tridente class (Type 209PN)",
+     "boats": 2,
+     "propulsion": "diesel-electric with AIP",
+     "role": "attack",
+     "names": "NRP Tridente (S160), NRP Arpao (S161)"
+    }
+   ],
+   "submarines_quote": "The Portuguese Navy currently operates two Tridente-class submarines, the NRP Tridente and NRP Arpão",
+   "submarines_method": null,
+   "submarine_changes": [
+    {
+     "date": "2026-09-22",
+     "event": "The navy chief, Admiral Nobre de Sousa, said his priority is to buy a 'third submarine', which fits a fleet of two",
+     "source": "Executive Digest (Lusa interview)",
+     "url": "https://executivedigest.sapo.pt/entrevista-marinha-quer-terceiro-submarino-na-lei-de-programacao-militar/"
+    }
+   ],
+   "submarines_second_source": "Poder Naval, September 23, 2026 (press, newer)",
+   "submarines_second_source_url": "https://www.naval.com.br/blog/2026/09/23/marinha-portuguesa-quer-incluir-terceiro-submarino-na-lei-de-programacao-militar/",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Poland",
+   "iso2": "PL",
+   "submarines": 1,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": "official_statement",
+   "submarines_as_of": "June 2, 2026",
+   "submarines_second_check": "confirmed",
+   "submarines_source": "Training of Polish submariners to commence after the summer, Swedish Armed Forces (copy on GlobalSecurity.org)",
+   "submarines_source_url": "https://www.globalsecurity.org/military/library/news/2026/06/mil-260602-se-forsvarsmakten01.htm",
+   "aircraft_carriers": 0,
+   "flat_tops": 0,
+   "carriers_under_construction": 0,
+   "carriers_as_of": null,
+   "carriers_second_check": null,
+   "carriers_source": null,
+   "carriers_source_url": null,
+   "submarine_classes": [
+    {
+     "class": "Kilo class (Project 877E)",
+     "boats": 1,
+     "propulsion": "diesel-electric",
+     "role": "attack",
+     "names": "ORP Orzel"
+    }
+   ],
+   "submarines_quote": "As Poland's sole current submarine is an aging Russian Kilo-class vessel, this transition represents a significant technological leap.",
+   "submarines_method": "Poland is due to lease the Swedish submarine HMS Sodermanland, planned from 2028.",
+   "submarine_changes": [
+    {
+     "date": "2026-06-30",
+     "event": "The Swedish Armed Forces repeated that Poland's only current submarine is an older Kilo-class boat, and that HMS Sodermanland is planned to be leased from 2028",
+     "source": "Swedish Armed Forces",
+     "url": "https://www.forsvarsmakten.se/aktuellt/nyheter/kontrakt-med-polen-om-utbildning-samt-uthyrning-av-ubat/"
+    }
+   ],
+   "submarines_second_source": "Swedish Armed Forces, 'Training of Polish submariners to commence after the summer', June 2, 2026",
+   "submarines_second_source_url": "https://www.forsvarsmakten.se/en/news-and-events/news/training-of-polish-submariners-to-commence-after-the-summer/",
+   "ships": null,
+   "carriers_quote": null,
+   "carriers_note": null,
+   "carriers_second_source": null,
+   "carriers_second_source_url": null
+  },
+  {
+   "country": "Thailand",
+   "iso2": "TH",
+   "submarines": 0,
+   "nuclear_submarines": 0,
+   "ballistic_missile_submarines": 0,
+   "submarines_range_low": null,
+   "submarines_range_high": null,
+   "submarines_basis": null,
+   "submarines_as_of": null,
+   "submarines_second_check": null,
+   "submarines_source": null,
+   "submarines_source_url": null,
+   "aircraft_carriers": 0,
+   "flat_tops": 1,
+   "carriers_under_construction": 0,
+   "carriers_as_of": "August 27, 2026",
+   "carriers_second_check": "confirmed",
+   "carriers_source": "Report on the prime minister's inspection of the fleet, Siam Rath",
+   "carriers_source_url": "https://siamrath.co.th/politics/317738",
+   "submarine_classes": null,
+   "submarines_quote": null,
+   "submarines_method": null,
+   "submarine_changes": null,
+   "submarines_second_source": null,
+   "submarines_second_source_url": null,
+   "ships": [
+    {
+     "name": "HTMS Chakri Naruebet",
+     "hull": "911",
+     "type": "helicopter carrier",
+     "counts_as": "flattop",
+     "commissioned": "1997",
+     "propulsion": "conventional",
+     "status": "in commission",
+     "source": "Naval Technology",
+     "url": "https://www.naval-technology.com/projects/chakrinaruebet/"
+    }
+   ],
+   "carriers_quote": "โอกาสนี้ นายกรัฐมนตรีจะตรวจเยี่ยมการปฏิบัติการบนเรือหลวงจักรีนฤเบศร รับฟังการบรรยายสรุปสถานการณ์และแนวความคิดการใช้กำลัง",
+   "carriers_note": null,
+   "carriers_second_source": "HTMS Chakri Naruebet, Naval History Division, Naval Education Department, Royal Thai Navy",
+   "carriers_second_source_url": "https://navedu.navy.mi.th/site/navyhistory/uyer5lo4mrvo"
+  }
+ ]
+}

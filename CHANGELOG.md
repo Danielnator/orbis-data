@@ -14,6 +14,26 @@ Each dataset has its own version (year.month of the release, with a third number
 
 - **2026.12** (2026-12-14): First release as a dataset: 196 countries. The JSON file adds the weights and the list of 61 inputs.
 
+## Defense pacts in force, 2026
+
+- **2026.12** (2026-12-14): First release: 103 treaties and arrangements, 34 of them counted as defense pacts in force.
+
+## Submarines and aircraft carriers by country, 2026
+
+- **2026.12** (2026-12-14): First release: 39 navies, 476 submarines and 21 aircraft carriers.
+
+## Mandatory military service by country, 2026
+
+- **2026.12** (2026-12-14): First release: 54 countries.
+
+## Countries without an army, 2026
+
+- **2026.12** (2026-12-14): First release: 21 states.
+
+## US arms sales and military aid by country
+
+- **2026.12** (2026-12-14): First release: 189 countries and 323 notifications to Congress, up to December 8, 2026.
+
 ## Largest defense companies, fiscal 2025
 
 - **2026.12** (2026-12-14): First release: 33 companies in 12 countries.
