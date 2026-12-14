@@ -1,0 +1,197 @@
+country,iso2,active_troops,range_low,range_high,basis,as_of,source,source_url
+China,CN,2000000,,,published_figure,2019,China's defence white paper,http://english.www.gov.cn/archive/whitepaper/201907/24/content_WS5d3941ddc6d08408f502283d.html
+Russia,RU,1550500,,,published_figure,September 2026,Presidential decree No. 700,http://publication.pravo.gov.ru/document/0001202609280040
+India,IN,1380504,,,published_figure,2024,"Indian Parliament, Standing Committee on Defence",https://sansad.in/getFile/lsscommittee/Defence/18_Defence_8.pdf?source=loksabhadocs
+United States,US,1318300,,,published_figure,July 2026,US Defense Manpower Data Center,https://dwp.dmdc.osd.mil/dwp/api/downloadZ?fileId=143685&groupName=milTop
+North Korea,KP,1280000,,,published_figure,2022,South Korea's Defense White Paper,https://www.koreatimes.co.kr/foreignaffairs/northkorea/20230216/n-korea-labeled-enemy-again-in-s-koreas-defense-white-paper
+Pakistan,PK,950000,750000,1200000,orbis_estimate,,"Finance Division costing, via Dawn (2021)",https://www.dawn.com/news/1634869/cabinet-approves-15pc-increment-in-military-personnel-salaries-in-addition-to-earlier-10pc-raise
+Ukraine,UA,800000,,,published_figure,December 2025,President Zelensky,https://en.interfax.com.ua/news/general/1127816-amp.html
+Egypt,EG,730000,500000,1000000,orbis_estimate,,Military Service Law 127 of 1980,https://lawyeregypt.net/?p=22950
+Iran,IR,610000,,,published_figure,2019,US Defense Intelligence Agency,https://www.dia.mil/Portals/110/Images/News/Military_Powers_Publications/Iran_Military_Power_LR.pdf
+Indonesia,ID,600000,570000,660000,orbis_estimate,,"ASABRI figures given to Parliament, via Bisnis (2026)",https://bisnis.qoo10.co.id/494199/asabri-tekan-beban-klaim-tht-tapi-rasio-masih-di-atas-100/
+South Korea,KR,450000,,,published_figure,July 2025,South Korea's Defense Ministry,https://www.fnnews.com/news/202508220940296471
+Vietnam,VN,450000,,,published_figure,2009,Vietnam's defence white paper,https://surrey.ac.uk/sites/default/files/2024-09/2009_Vietnam.pdf
+Iraq,IQ,400000,340000,460000,orbis_estimate,,"Iraq Federal Budget Law 2023, manpower table",https://www.kirkuknow.com/uploads/2022/kanon-almoazn-202320242025.pdf
+Saudi Arabia,SA,390000,250000,600000,orbis_estimate,,"Saudi pension statistics 2021, via Al-Jazirah",https://www.al-jazirah.com/2022/20221025/ln4.htm
+Ethiopia,ET,380000,250000,550000,orbis_estimate,,"Ethiopia Ministry of Finance, mid-year review 2025/26",https://www.mofed.gov.et/media/filer_public/ee/f5/eef50cc8-4871-425e-b738-33fe9ed649e0/mid_year_review_2025_26_final_2.pdf
+Thailand,TH,340000,320000,360000,orbis_estimate,,"Thai Defence Ministry figures, via Rocket Media Lab",https://rocketmedialab.co/ministry-of-defense-personnel/
+Brazil,BR,339781,,,published_figure,December 2025,Brazilian Ministry of Defence,https://www.gov.br/defesa/pt-br/acesso-a-informacao/transparencia-e-prestacao-de-contas/relatorio-de-gestao/relatorio-de-gestao-2025/arquivos/RgMd25_v3.280426.pdf
+Turkey,TR,324639,,,published_figure,end of 2024,Turkish Court of Accounts,https://www.sayistay.gov.tr/reports/download/ZwoRkM4gLJ-milli-savunma-bakanligi
+Algeria,DZ,290000,180000,470000,orbis_estimate,,"Algerian Defence Ministry, national service rules",https://www.mdn.dz/site_principal/sommaire/service/reserve_an.php
+Morocco,MA,280000,230000,350000,orbis_estimate,,"Defence budget presentation to Parliament, via Hespress (2025)",https://fr.hespress.com/449963-449963.html
+Mexico,MX,250012,,,published_figure,2025 to 2026,Mexico's Defence and Navy ministries,https://transparencia.defensa.gob.mx/pdf/Informe_de_Labores_2025-2026/2o_Informe_de_Labores_2025-2026.pdf
+Colombia,CO,240000,215000,260000,orbis_estimate,,Colombian Defence Ministry report to Congress (2026),https://www.redjurista.com/Compilaciones2018/gacetasCongreso/2026/gc_1104_2026.pdf
+Nigeria,NG,223000,,,published_figure,2022,Nigeria's defence minister,https://gazettengr.com/nigerias-military-overstretched-120000-soldiers-should-be-recruited-biannually-defence-minister/
+Poland,PL,220000,,,published_figure,June 2026,Polish Ministry of National Defence,https://defence24.pl/sily-zbrojne/mamy-najnowsze-dane-tylu-zolnierzy-ma-polska-news-defence24
+Japan,JP,217701,,,published_figure,March 2026,Japan Ministry of Defense,https://www.mod.go.jp/j/press/wp/wp2026/pdf/R08shiryo.pdf
+Bangladesh,BD,204596,,,published_figure,2017,"Bangladesh government, answer in Parliament",https://web.archive.org/web/20260624115616/https://www.bd-pratidin.com/news/2017/06/08/238362
+Israel,IL,200000,185000,220000,orbis_estimate,,"IDF manpower figures, via the Jerusalem Post (2024)",https://www.jpost.com/israel-news/article-829126
+Sudan,SD,200000,120000,300000,cia_factbook,2025,CIA World Factbook (frozen January 2026 text),https://www.cia.gov/the-world-factbook/countries/sudan/
+Yemen,YE,200000,180000,220000,orbis_estimate,2026,"Al Jazeera, 9 May 2026, citing an anonymous military source",https://www.aljazeera.com/economy/2026/5/9/financial-struggles-haunt-yemens-army-as-wage-payments-stall
+France,FR,198398,,,published_figure,2025,French Ministry of the Armed Forces,https://www.defense.gouv.fr/sites/default/files/ministere-armees/Chiffres_Cle%CC%81s_2026FR-webVF.pdf
+Sri Lanka,LK,193140,,,published_figure,May 2026,"Sri Lanka Ministry of Defence, answer in Parliament",https://counterpoint.lk/over-34-000-military-personnel-leave-tri-forces-in-last-five-years/
+Germany,DE,186200,,,published_figure,September 2026,Bundeswehr,https://www.bundeswehr.de/de/ueber-die-bundeswehr/zahlen-daten-fakten/personalzahlen-bundeswehr
+Afghanistan,AF,181084,,,published_figure,December 2025,Taliban Defence Ministry spokesman,https://atlaspress.news/en/?p=4607
+Myanmar,MM,180000,130000,250000,orbis_estimate,,"MDSI conscription report, via DMG (2026)",https://mail.dmediag.com/news/jroou.html
+South Sudan,SS,175000,150000,200000,cia_factbook,2025,CIA World Factbook (frozen January 2026 text),https://www.cia.gov/the-world-factbook/countries/south-sudan/
+Taiwan,TW,170000,,,published_figure,2024,"US Department of Defense, China Military Power Report",https://media.defense.gov/2025/Dec/23/2003849070/-1/-1/1/ANNUAL-REPORT-TO-CONGRESS-MILITARY-AND-SECURITY-DEVELOPMENTS-INVOLVING-THE-PEOPLES-REPUBLIC-OF-CHINA-2025.PDF
+Philippines,PH,166454,,,published_figure,2025,Philippine Department of Budget and Management,https://www.dbm.gov.ph/wp-content/uploads/Staffing/STAFFING2027/DND/DND.pdf
+Italy,IT,162951,,,published_figure,2024 average,Italian Ministry of Defence,https://documenti.camera.it/_dati/leg19/lavori/documentiparlamentari/indiceetesti/036/004/INTERO.pdf
+Eritrea,ER,150000,80000,250000,orbis_estimate,,UK Home Office report on Eritrean national service (2025),https://www.gov.uk/government/publications/eritrea-country-policy-and-information-notes/country-policy-and-information-note-national-service-and-illegal-exit-eritrea-december-2025-accessible
+Venezuela,VE,140000,110000,200000,orbis_estimate,,"Venezuelan budget laws, compiled by RESDAL",https://www.resdal.org/assets/atlas_2016_esp_26.pdf
+United Kingdom,GB,137480,,,published_figure,July 2026,UK Ministry of Defence,https://www.gov.uk/government/statistics/quarterly-service-personnel-statistics-2026/quarterly-service-personnel-statistics-1-july-2026
+DR Congo,CD,125000,100000,275216,cia_factbook,2025,"CIA World Factbook (frozen edition, January 2026; public domain), public copy in the factbook.json repository",https://raw.githubusercontent.com/factbook/factbook.json/master/africa/cg.json
+Malaysia,MY,121000,110000,130000,published_figure,September 2025,"Defence Minister Mohamed Khaled Nordin at the launch of the Defence White Paper Mid-Term Review, 11 September 2025, quoted by The Star",https://www.thestar.com.my/news/nation/2025/09/11/defence-ministry-outlines-new-strategy-to-address-modern-threats
+Spain,ES,116852,,,published_figure,January 2026,Spanish Parliament's Military Life Observatory,https://www.congreso.es/public_oficiales/L15/CONG/DS/CO/DSCD-15-CO-492.PDF
+Greece,GR,112000,100000,120000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://raw.githubusercontent.com/factbook/factbook.json/783ed27f7a1116663c10e7b39d162d0c4500505d/europe/gr.json
+Angola,AO,100000,,,cia_factbook,2025,"CIA World Factbook (frozen edition, January 2026; public domain), public copy in the factbook.json repository",https://raw.githubusercontent.com/factbook/factbook.json/master/africa/ao.json
+Azerbaijan,AZ,100000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026), read in the public factbook.json copy because cia.gov has taken the pages down",https://raw.githubusercontent.com/factbook/factbook.json/master/central-asia/aj.json
+Jordan,JO,100000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026), read in the public factbook.json copy because cia.gov has taken the pages down",https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/jo.json
+Syria,SY,100000,80000,130000,orbis_estimate,June 2025,"The National, citing a Syrian military official",https://www.thenationalnews.com/news/mena/2025/06/03/hts-brings-in-100000-men-into-new-syrian-army/
+Cambodia,KH,95000,70000,115000,orbis_estimate,,Cambodia budget law 2026,https://data.opendevelopmentcambodia.net/en/dataset/ad9b7314-5dd4-4505-93c0-bf78277947da/resource/36bf2fcb-f0f7-4c3b-9251-a0a043924324/download/__.pdf
+Peru,PE,85000,,,cia_factbook,2025,"CIA World Factbook, January 2026 (US government, public domain), archived page",https://web.archive.org/web/20260114100555/https://www.cia.gov/the-world-factbook/countries/peru/
+Nepal,NP,81277,81000,96477,published_figure,July 2023,"Defence Minister Purna Bahadur Khadka's answer in the National Assembly, July 2023, reported by The Kathmandu Post",https://kathmandupost.com/national/2023/07/21/numerical-strength-of-nepal-army-comes-into-focus-once-again
+Argentina,AR,75000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026), public domain",https://www.cia.gov/the-world-factbook/countries/argentina/
+Canada,CA,75000,,,cia_factbook,2025,"CIA World Factbook (frozen edition, January 2026; public domain), as supplied in the group brief",https://www.cia.gov/the-world-factbook/
+Chile,CL,70000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026), public domain",https://www.cia.gov/the-world-factbook/countries/chile/
+Lebanon,LB,70000,65000,80000,cia_factbook,2025,"CIA World Factbook (frozen January 2026 text, public domain)",https://www.cia.gov/the-world-factbook/countries/lebanon/
+Libya,LY,70000,40000,120000,orbis_estimate,2025,Orbis estimate from an official LNA statement (and no allowed GNU figure),https://www.al-monitor.com/originals/2026/05/message-friends-and-foes-libyan-national-army-conducts-grand-exercises
+Romania,RO,65000,60000,74813,published_figure,July 2025,"Defence Minister Ionut Mosteanu, quoted by Digi24, 11 July 2025",https://www.digi24.ro/stiri/actualitate/politica/ministrul-apararii-cere-dublarea-armatei-ionut-mosteanu-despre-inarmarea-romaniei-cu-bani-europeni-contracte-de-miliarde-3322907
+Australia,AU,61711,,,published_figure,"FY2025-26 (average full-time equivalent, estimated actual)","Defence Portfolio Budget Statements 2026-27, Table 8: Planned Workforce Forecast, Department of Defence",https://www.defence.gov.au/sites/default/files/2026-05/Part-2-2026-27-Defence-PB-Statements-Defence.pdf
+South Africa,ZA,61251,,,published_figure,31 March 2025,"Department of Defence Annual Report 2024/25, Part D Human Resource Management, 'DOD strength distribution per category, as on 31 March 2025'",https://www.gov.za/sites/default/files/gcis_document/202511/department-defence-annual-report-2024-2025.pdf
+Dominican Republic,DO,57629,55000,60000,published_figure,2024,"RESDAL, Atlas Comparativo de la Defensa 2024 (Dominican Republic chapter), from the official Ministerio de Defensa site",https://www.resdal.org/esp/files/26-ESP-Republica_Dominicana.pdf
+Belarus,BY,55000,50000,60000,cia_factbook,2025,"CIA World Factbook, January 2026 (US government, public domain), archived page",https://web.archive.org/web/20260118220644/https://www.cia.gov/the-world-factbook/countries/belarus/
+Singapore,SG,55000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026), public domain",https://www.cia.gov/the-world-factbook/countries/singapore/
+Cuba,CU,50000,40000,60000,cia_factbook,2025,CIA World Factbook (frozen January 2026 text),https://www.cia.gov/the-world-factbook/countries/cuba/
+Kazakhstan,KZ,50000,,,cia_factbook,2025,"CIA World Factbook (frozen edition, January 2026; public domain), as supplied in the group brief",https://www.cia.gov/the-world-factbook/countries/kazakhstan/
+Niger,NE,50000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+United Arab Emirates,AE,50000,,,published_figure,2022,US Congressional Research Service,https://www.congress.gov/crs_external_products/RS/PDF/RS21852/RS21852.141.pdf
+Uzbekistan,UZ,50000,40000,65000,cia_factbook,2025,"CIA World Factbook (frozen edition, January 2026; public domain), as supplied in the group brief",https://www.cia.gov/the-world-factbook/countries/uzbekistan/
+Armenia,AM,45000,40000,50000,cia_factbook,2025,"CIA World Factbook (frozen January 2026), read in the public factbook.json copy because cia.gov has taken the pages down",https://raw.githubusercontent.com/factbook/factbook.json/master/central-asia/am.json
+Cameroon,CM,45000,40000,50000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Uganda,UG,45000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Netherlands,NL,43000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026 edition, public domain), as supplied in the Orbis group brief",https://www.cia.gov/the-world-factbook/
+Ecuador,EC,41000,40000,41000,published_figure,October 2025,"Instituto de Seguridad Social de las Fuerzas Armadas (ISSFA) membership data, reported by El Diario, 10 December 2025 (archived copy)",https://web.archive.org/web/2026/https://www.eldiario.ec/ecuador/proyecto-del-issfa-propone-aumentar-anos-de-aportes-y-la-forma-como-se-calcula-las-pensiones-para-militares-en-ecuador-10122025/
+Oman,OM,40000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026), Military and Security Forces, Oman",https://www.cia.gov/the-world-factbook/
+Chad,TD,37500,35000,40000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Mali,ML,37500,35000,40000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Georgia,GE,37000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Tunisia,TN,35000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Turkmenistan,TM,35000,,,cia_factbook,2025,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/turkmenistan/
+Bolivia,BO,32500,30000,35000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Rwanda,RW,32500,30000,35000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Hungary,HU,30000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Laos,LA,30000,,,cia_factbook,2025,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/laos/
+Zimbabwe,ZW,30000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Bulgaria,BG,28000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Czechia,CZ,28000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Burundi,BI,27500,25000,30000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Côte d'Ivoire,CI,27500,25000,30000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Sweden,SE,25700,25000,26600,orbis_estimate,2025-12-31,Försvarsmaktens årsredovisning 2025,https://www.forsvarsmakten.se/globalassets/02-om-forsvarsmakten/myndighetsinformation/dokument/arsredovisningar/2025/forsvarsmaktens-arsredovisning-2025.pdf
+El Salvador,SV,25000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Kenya,KE,25000,,,cia_factbook,2025,"CIA World Factbook (frozen edition, January 2026; public domain), public copy in the factbook.json repository",https://raw.githubusercontent.com/factbook/factbook.json/master/africa/ke.json
+Portugal,PT,25000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Senegal,SN,25000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Serbia,RS,25000,18900,25000,cia_factbook,2025,"CIA World Factbook, January 2026 (US government, public domain), archived page",https://web.archive.org/web/20260115042142/https://www.cia.gov/the-world-factbook/countries/serbia/
+Tanzania,TZ,25000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Norway,NO,23700,22700,24400,orbis_estimate,2025,"Forsvaret, 'Forsvaret i tall' (updated 28 Apr 2026)",https://www.forsvaret.no/om-forsvaret/forsvaret-i-tall
+Uruguay,UY,23103,22642,27207,published_figure,31 December 2025,"Informe de Vinculos Laborales con el Estado 2025, Cuadro 1a, Oficina Nacional del Servicio Civil",https://www.gub.uy/oficina-nacional-servicio-civil/sites/oficina-nacional-servicio-civil/files/documentos/publicaciones/Informe_Vinculos_2025.pdf
+Finland,FI,23100,21400,24500,orbis_estimate,2025,"Puolustusvoimat annual report and accounts 2025; State budget proposal 2026, chapter 27.10",https://puolustusvoimat.fi/documents/1948673/0/PUOLUSTUSVOIMAT%20-%20KIRJANPITOYKSIK%C3%96N%20TOIMINTAKERTOMUS%20JA%20TILINP%C3%84%C3%84T%C3%96S%20VUODELTA%202025.pdf/8fa7ff92-c3bd-5fa1-1144-fa41bd7c60ea ; https://budjetti.vm.fi/indox/sisalto.jsp?year=2026&lang=fi&maindoc=/2026/tae/hallituksenEsitys/hallituksenEsitys.xml&id=/2026/tae/hallituksenEsitys/YksityiskohtaisetPerustelut/27/10/10.html
+Belgium,BE,23000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026 edition, public domain), as supplied in the Orbis group brief",https://www.cia.gov/the-world-factbook/
+Austria,AT,21500,20000,23000,orbis_estimate,2026,"Parliamentary answer 3597/AB (Defence Minister Tanner, 3 Feb 2026); ORF 3 Feb 2026 citing the Defence Ministry",https://www.parlament.gv.at/dokument/XXVIII/AB/3597/imfname_1737528.pdf ; https://orf.at/stories/3419022/
+Denmark,DK,20200,18900,20900,orbis_estimate,2025-12,"Danmarks Statistik, Analyse 2026:04 'Hvem er ansat i Forsvaret?' (9 Sep 2026)",https://www.dst.dk/da/Statistik/udgivelser/analyser/58426-hvem-er-ansat-i-forsvaret
+Burkina Faso,BF,20000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Guatemala,GT,20000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Lithuania,LT,20000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Somalia,SO,20000,,,cia_factbook,2025,"CIA World Factbook, Military and Security (Jan 2026)",https://www.cia.gov/the-world-factbook/countries/somalia/
+Togo,TG,20000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Switzerland,CH,18700,16000,22000,orbis_estimate,2025,"Swiss Federal Council press release, 3 Mar 2026; Swiss Army Training Command interim report, 21 Aug 2026",https://www.admin.ch/de/newnsb/zzJujbncJVvww3zq_Mu6U ; https://www.vtg.admin.ch/dam/de/sd-web/nQNi7ly8GMU-/Zwischenbericht_Massnahmen_DsG_de.pdf
+Ghana,GH,17500,15000,20000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Kuwait,KW,17000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026), Military and Security Forces, Kuwait",https://www.cia.gov/the-world-factbook/
+Mauritania,MR,17000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Slovakia,SK,17000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Zambia,ZM,16000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Croatia,HR,15000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Honduras,HN,15000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Mongolia,MN,15000,10000,20000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Paraguay,PY,15000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Qatar,QA,15000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026), Military and Security Forces, Qatar",https://www.cia.gov/the-world-factbook/
+Cyprus,CY,13500,12000,15000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Madagascar,MG,13000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Republic of the Congo,CG,13000,12000,14000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Central African Republic,CF,12500,10000,15000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Kyrgyzstan,KG,12500,10000,15000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Mozambique,MZ,12000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Namibia,NA,12000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Nicaragua,NI,12000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Benin,BJ,11000,10000,12000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Guinea,GN,11000,10000,12000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Bahrain,BH,10000,10000,11000,cia_factbook,2025,"CIA World Factbook (frozen January 2026), read in the public factbook.json copy because cia.gov has taken the pages down",https://raw.githubusercontent.com/factbook/factbook.json/master/middle-east/ba.json
+Bosnia and Herzegovina,BA,10000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Botswana,BW,10000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Malawi,MW,10000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Sierra Leone,SL,10000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Tajikistan,TJ,10000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Latvia,LV,9000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+New Zealand,NZ,8865,,,published_figure,30 June 2025,"NZDF Annual Report 2025 (New Zealand Defence Force), 'Total personnel by Service/Arm as of 30 June 2025'",https://www.nzdf.mil.nz/assets/Uploads/DocumentLibrary/NZDF-Annual-Report-2025.pdf
+Djibouti,DJ,8500,7500,10000,cia_factbook,2025,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/djibouti/
+Ireland,IE,7778,7750,7800,published_figure,2026-03-31,"Minister for Defence, Dáil Éireann debate 13 May 2026",https://data.oireachtas.ie/ie/oireachtas/debateRecord/dail/2026-05-13/debate/mul@/main.pdf
+Albania,AL,7500,,,cia_factbook,2025,CIA World Factbook (frozen January 2026 edition),https://www.cia.gov/the-world-factbook/
+Bhutan,BT,7500,7000,8000,cia_factbook,2025,"CIA World Factbook, Military and Security (Jan 2026)",https://www.cia.gov/the-world-factbook/countries/bhutan/
+Estonia,EE,7500,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Brunei,BN,7000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Gabon,GA,7000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Moldova,MD,6500,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+North Macedonia,MK,6000,,,cia_factbook,2025,"CIA World Factbook (frozen January 2026), public domain",https://www.cia.gov/the-world-factbook/countries/north-macedonia/
+Slovenia,SI,6000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Trinidad and Tobago,TT,5000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Kosovo,XK,4450,4300,4600,published_figure,2025,"Kosovo Ministry of Defence, Annual Report 2025, p.18",https://mod.rks-gov.net/wp-content/uploads/2026/07/Annual-Report-2025.pdf
+Fiji,FJ,4000,,,cia_factbook,2025,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/fiji/
+Guinea-Bissau,GW,4000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Jamaica,JM,4000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Papua New Guinea,PG,4000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Gambia,GM,3500,3000,4000,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Guyana,GY,3500,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Maldives,MV,3500,3000,4000,cia_factbook,2025,"CIA World Factbook, Military and Security (Jan 2026)",https://www.cia.gov/the-world-factbook/countries/maldives/
+Eswatini,SZ,3000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Haiti,HT,2867,2800,2900,published_figure,2026-11,"Haitian Defence Minister Mario Andrésol, reported by Le Nouvelliste (1 Dec 2026)",https://www.lenouvelliste.com/article/274453/575-millions-de-dollars-sur-trois-ans-pour-les-forces-armees-dhaiti
+Equatorial Guinea,GQ,2000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Lesotho,LS,2000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Liberia,LR,2000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Malta,MT,2000,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Montenegro,ME,2000,,,cia_factbook,2025,CIA World Factbook (frozen January 2026 edition),https://www.cia.gov/the-world-factbook/
+Suriname,SR,2000,,,cia_factbook,2025,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/suriname/
+Timor-Leste,TL,2000,,,cia_factbook,2025,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/timor-leste/
+Bahamas,BS,1650,1500,1800,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Belize,BZ,1500,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Cape Verde,CV,1250,1000,1500,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Luxembourg,LU,900,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Barbados,BB,600,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Comoros,KM,600,,,cia_factbook,2023,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/comoros/
+Tonga,TO,600,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+São Tomé and Príncipe,ST,500,,,cia_factbook,2023,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/sao-tome-and-principe/
+Seychelles,SC,500,,,cia_factbook,2025,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Antigua and Barbuda,AG,300,,,cia_factbook,2025,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/antigua-and-barbuda/
+Saint Kitts and Nevis,KN,200,,,cia_factbook,2024,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/saint-kitts-and-nevis/
+Andorra,AD,0,,,no_armed_forces,,,
+Costa Rica,CR,0,,,no_armed_forces,,,
+Dominica,DM,0,,,no_armed_forces,,,
+Grenada,GD,0,,,no_armed_forces,,,
+Iceland,IS,0,,,no_armed_forces,,,
+Kiribati,KI,0,,,no_armed_forces,,,
+Liechtenstein,LI,0,,,no_armed_forces,,,
+Marshall Islands,MH,0,,,no_armed_forces,,,
+Mauritius,MU,0,,,no_armed_forces,2026,"CIA World Factbook, Military and Security",https://www.cia.gov/the-world-factbook/countries/mauritius/
+Micronesia,FM,0,,,no_armed_forces,,,
+Monaco,MC,0,,,no_armed_forces,,,
+Nauru,NR,0,,,no_armed_forces,,,
+Palau,PW,0,,,no_armed_forces,,,
+Palestine,PS,0,0,11500,no_armed_forces,2024,"CIA World Factbook (West Bank, 2024); US GAO report GAO-10-505 (May 2010)",https://worldfactbookarchive.org/export/print?codes=WE&end=2024&print=1&start=2024 ; https://www.gao.gov/assets/a304335.html
+Panama,PA,0,,,no_armed_forces,,,
+Saint Lucia,LC,0,,,no_armed_forces,,,
+Saint Vincent and the Grenadines,VC,0,,,no_armed_forces,,,
+Samoa,WS,0,,,no_armed_forces,,,
+San Marino,SM,0,,,no_armed_forces,,"CIA World Factbook, January 2026 edition (public domain)",https://github.com/factbook/factbook.json
+Solomon Islands,SB,0,,,no_armed_forces,,,
+Tuvalu,TV,0,,,no_armed_forces,,,
+Vanuatu,VU,0,,,no_armed_forces,,,
