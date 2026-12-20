@@ -6,7 +6,7 @@ Orbis compiled these datasets from public documents: budget laws, treaty texts, 
 |---|---|---|---|---|
 | [Military spending by country, 2025](https://learnorbis.com/data/military-spending) | 196 | 2026.12 | [CSV](data/military-spending.csv), [JSON](data/military-spending.json) | [docs/military-spending.md](docs/military-spending.md) |
 | [Active troops by country, 2026](https://learnorbis.com/data/army-size) | 196 | 2026.12 | [CSV](data/army-size.csv), [JSON](data/army-size.json) | [docs/army-size.md](docs/army-size.md) |
-| [Orbis Power Index, 2026](https://learnorbis.com/data/power-index) | 196 | 2026.12 | [CSV](data/power-index.csv), [JSON](data/power-index.json) | [docs/power-index.md](docs/power-index.md) |
+| [Orbis Power Index, 2026](https://learnorbis.com/data/power-index) | 196 | 2026.12.1 | [CSV](data/power-index.csv), [JSON](data/power-index.json) | [docs/power-index.md](docs/power-index.md) |
 | [Defense pacts in force, 2026](https://learnorbis.com/data/defense-pacts) | 103 | 2026.12 | [CSV](data/defense-pacts.csv), [JSON](data/defense-pacts.json) | [docs/defense-pacts.md](docs/defense-pacts.md) |
 | [Submarines and aircraft carriers by country, 2026](https://learnorbis.com/data/submarines-and-aircraft-carriers) | 39 | 2026.12 | [CSV](data/submarines-and-aircraft-carriers.csv), [JSON](data/submarines-and-aircraft-carriers.json) | [docs/submarines-and-aircraft-carriers.md](docs/submarines-and-aircraft-carriers.md) |
 | [Mandatory military service by country, 2026](https://learnorbis.com/data/military-service) | 54 | 2026.12 | [CSV](data/military-service.csv), [JSON](data/military-service.json) | [docs/military-service.md](docs/military-service.md) |

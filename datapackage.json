@@ -155,7 +155,7 @@
       "path": "data/power-index.csv",
       "format": "csv",
       "mediatype": "text/csv",
-      "version": "2026.12",
+      "version": "2026.12.1",
       "schema": {
         "fields": [
           {

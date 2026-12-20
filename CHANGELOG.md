@@ -12,6 +12,7 @@ Each dataset has its own version (year.month of the release, with a third number
 
 ## Orbis Power Index, 2026
 
+- **2026.12.1** (2026-12-20): Universities measure moved to the 2026 Leiden Ranking (papers of 2021 to 2024). Counts changed for 14 countries, among them China (135 to 156), the United States (93 to 90) and the United Kingdom (30 to 26). Poland and Israel swap ranks 25 and 26, Portugal and Venezuela ranks 50 and 51. The United States' share falls from 20.7% to 20.6%.
 - **2026.12** (2026-12-14): First release as a dataset: 196 countries. The JSON file adds the weights and the list of 61 inputs.
 
 ## Defense pacts in force, 2026

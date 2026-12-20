@@ -97,7 +97,7 @@
    "source_url": "https://comtradeplus.un.org",
    "source_license": "https://uncomtrade.org/docs/faqs-on-use-and-re-dissemination/",
    "credit_line": "Source: UN Comtrade Database; shares calculated by Orbis.",
-   "updated": "2026-12-03"
+   "updated": "2026-12-16"
   },
   {
    "slug": "chip-dependence",
@@ -196,7 +196,7 @@
    "source_url": "https://comtradeplus.un.org",
    "source_license": "https://uncomtrade.org/docs/faqs-on-use-and-re-dissemination/",
    "credit_line": "Source: UN Comtrade Database; shares calculated by Orbis. Turkey: Eurostat.",
-   "updated": "2026-12-11"
+   "updated": "2026-12-20"
   },
   {
    "slug": "hormuz-dependence",
@@ -223,7 +223,7 @@
    "source_url": "https://comtradeplus.un.org",
    "source_license": "https://uncomtrade.org/docs/faqs-on-use-and-re-dissemination/",
    "credit_line": "Source: UN Comtrade Database; shares calculated by Orbis.",
-   "updated": "2026-12-03"
+   "updated": "2026-12-20"
   },
   {
    "slug": "us-export-dependence",
@@ -334,7 +334,7 @@
    "source_url": "https://www.eia.gov/international/data/world",
    "source_license": "https://www.eia.gov/about/copyrights_reuse.php",
    "credit_line": "Source: US Energy Information Administration, International Energy Statistics (public domain); electricity imports: Ember, Yearly Electricity Data (CC BY 4.0). Ratios calculated by Orbis.",
-   "updated": "2026-12-03"
+   "updated": "2026-12-20"
   },
   {
    "slug": "coal-dependence",
@@ -379,7 +379,7 @@
    "source_url": "https://ember-energy.org/data/yearly-electricity-data/",
    "source_license": "https://creativecommons.org/licenses/by/4.0/",
    "credit_line": "Electricity: Ember, Yearly Electricity Data (CC BY 4.0). Energy consumption and coal production: US Energy Information Administration, International Energy Data. Shares of energy calculated by Orbis.",
-   "updated": "2026-12-03"
+   "updated": "2026-12-20"
   },
   {
    "slug": "water-dependence",
@@ -418,7 +418,7 @@
    "source_url": "https://data.apps.fao.org/aquastat/",
    "source_license": "https://www.fao.org/contact-us/terms/db-terms-of-use/en/",
    "credit_line": "FAO. 2026. AQUASTAT Dissemination System. Accessed on December 3, 2026. https://data.apps.fao.org/aquastat/ Licence: CC-BY-4.0. Population: UN DESA, World Population Prospects 2024 (CC BY 3.0 IGO). Water per person and inflow volumes calculated by Orbis.",
-   "updated": "2026-12-03"
+   "updated": "2026-12-16"
   }
  ],
  "rows": [

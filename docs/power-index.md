@@ -1,8 +1,8 @@
 # Orbis Power Index, 2026
 
-Each country's share of world power, for 196 countries. The index combines 61 inputs in six pillars: economy, military, technology, resources, people and reach. The United States holds 20.7% of world power and China holds 15.6%.
+Each country's share of world power, for 196 countries. The index combines 61 inputs in six pillars: economy, military, technology, resources, people and reach. The United States holds 20.6% of world power and China holds 15.6%.
 
-- **Version:** 2026.12, released 2026-12-14
+- **Version:** 2026.12.1, released 2026-12-20
 - **Rows:** 196 countries
 - **Files:** [`data/power-index.csv`](../data/power-index.csv), [`data/power-index.json`](../data/power-index.json)
 - **Page with a preview:** https://learnorbis.com/data/power-index
@@ -42,8 +42,9 @@ The weights are a judgment, so the file also shows how far a country's rank move
 
 ## How to cite
 
-> Orbis (2026). Orbis Power Index, 2026, version 2026.12 [Data set]. https://learnorbis.com/data/power-index. Licensed under CC BY 4.0.
+> Orbis (2026). Orbis Power Index, 2026, version 2026.12.1 [Data set]. https://learnorbis.com/data/power-index. Licensed under CC BY 4.0.
 
 ## Versions
 
+- **2026.12.1** (2026-12-20): Universities measure moved to the 2026 Leiden Ranking (papers of 2021 to 2024). Counts changed for 14 countries, among them China (135 to 156), the United States (93 to 90) and the United Kingdom (30 to 26). Poland and Israel swap ranks 25 and 26, Portugal and Venezuela ranks 50 and 51. The United States' share falls from 20.7% to 20.6%.
 - **2026.12** (2026-12-14): First release as a dataset: 196 countries. The JSON file adds the weights and the list of 61 inputs.
